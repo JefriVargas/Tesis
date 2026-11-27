@@ -1,0 +1,6 @@
+{
+  "schema_version": 1,
+  "umbral_calidad_para_bono": 0.8,
+  "peso_maximo_bono_nivel": 0.15,
+  "rmse_inactiva_para_factor_cero_grados": 10.0
+}

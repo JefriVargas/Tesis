@@ -1,0 +1,364 @@
+{
+  "sintetico": true,
+  "piloto": false,
+  "protocolo": {
+    "umbral_calidad": 0.8,
+    "recompensa_fallo": -1.0,
+    "longitud_bloque": 3,
+    "umbral_viabilidad": 0.8,
+    "bloques_iniciales": 256,
+    "bloques_maximos": 1024,
+    "semilla_contrafactual": 850000000,
+    "semilla_pacientes": 26012000,
+    "semilla_politicas": 26012600,
+    "semilla_remuestreo": 26012700,
+    "subida_reglas": 3,
+    "bootstrap": 10000,
+    "repeticiones": 96,
+    "realizaciones": 2
+  },
+  "politicas": {
+    "schema_version": 1,
+    "escalas_observacion": {
+      "tiempo_sesion_s": 960,
+      "repeticiones_completadas": 96,
+      "descanso_desde_ultima_s": 20,
+      "ultimo_nivel_objetivo_pct_nominal": 100,
+      "ultimo_rmse_activo_grados": 30,
+      "ultima_velocidad_angular_media_activa_grados_s": 30,
+      "ultima_velocidad_punta_menique_m_s": 0.2
+    },
+    "epsilon_greedy_contextual": {
+      "epsilon": 0.1,
+      "regularizacion": 1.0
+    },
+    "linucb": {
+      "alpha": 1.0,
+      "regularizacion": 1.0
+    },
+    "thompson_contextual": {
+      "varianza": 1.0,
+      "regularizacion": 1.0
+    },
+    "q_learning": {
+      "tasa": 0.1,
+      "descuento": 0.9,
+      "epsilon": 0.1
+    },
+    "reglas": {
+      "ventana": 3,
+      "subir": 0.85,
+      "bajar": 0.65,
+      "nivel_inicial": "40"
+    }
+  },
+  "perfiles": [
+    {
+      "id": "a01",
+      "estrato": "limitacion_menor",
+      "capacidad": [
+        47,
+        55,
+        34
+      ]
+    },
+    {
+      "id": "a02",
+      "estrato": "limitacion_menor",
+      "capacidad": [
+        51,
+        61,
+        38
+      ]
+    },
+    {
+      "id": "a03",
+      "estrato": "limitacion_menor",
+      "capacidad": [
+        54,
+        65,
+        40
+      ]
+    },
+    {
+      "id": "a04",
+      "estrato": "limitacion_menor",
+      "capacidad": [
+        49,
+        62,
+        36
+      ]
+    },
+    {
+      "id": "a05",
+      "estrato": "limitacion_intermedia",
+      "capacidad": [
+        36,
+        46,
+        27
+      ]
+    },
+    {
+      "id": "a06",
+      "estrato": "limitacion_intermedia",
+      "capacidad": [
+        40,
+        49,
+        30
+      ]
+    },
+    {
+      "id": "a07",
+      "estrato": "limitacion_intermedia",
+      "capacidad": [
+        43,
+        52,
+        32
+      ]
+    },
+    {
+      "id": "a08",
+      "estrato": "limitacion_intermedia",
+      "capacidad": [
+        38,
+        51,
+        29
+      ]
+    },
+    {
+      "id": "a09",
+      "estrato": "limitacion_mayor",
+      "capacidad": [
+        25,
+        34,
+        19
+      ]
+    },
+    {
+      "id": "a10",
+      "estrato": "limitacion_mayor",
+      "capacidad": [
+        27,
+        36,
+        20
+      ]
+    },
+    {
+      "id": "a11",
+      "estrato": "limitacion_mayor",
+      "capacidad": [
+        29,
+        38,
+        22
+      ]
+    },
+    {
+      "id": "a12",
+      "estrato": "limitacion_mayor",
+      "capacidad": [
+        31,
+        42,
+        23
+      ]
+    }
+  ],
+  "sha256_insumos": {
+    "ampliacion_maximo_viable/evaluar.py": "186282e392b0b065b2159fa9c5fc9e468a877fffa5b9a49b58494adaee13569f",
+    "ampliacion_maximo_viable/referencia.py": "05d2067777f22f7cebf7accc732c7dbb0e20fff1f3d12134684705834e06ae84",
+    "ampliacion_maximo_viable/protocolo.json": "fe966cec82ac44594d1588cf937b4588c034b4f896ee16347913f8b43db7fa93",
+    "ampliacion_maximo_viable/resultados/pausas.json": "6dcc73978ee80b5525349ac38236f1304ed05245d0a3e6837fe1e063950dd106",
+    "ampliacion_3cc/entorno_3cc.py": "f67c401a074e9c523e92c6e01093cb297a48329d4cbb74e4db4f24eff31b66da",
+    "ampliacion_3cc/modelo_3cc.py": "90b8ba038ed9f013991de483346f34e7ea593f2ee5278fe9ad4f886bbd2798d7",
+    "ampliacion_3cc/variabilidad_motora.py": "c8a7d24025079abb83cb2627faa9de75b2a937828c212daf749ffb29517ce6b2",
+    "ampliacion_3cc/cargas_3cc.json": "b2d5ca5cbf54c0b2edc96c9b05318f2b3ee141dd0b9df76bbedaff6bd64c606c",
+    "ampliacion_3cc/config_variabilidad.json": "b62589568800bdd34c974cfe6822e0265a1c6fbdb2edbd8609c4093d7e051cff",
+    "ampliacion_politicas/politicas.py": "b0e60c49b673cd99478789dd2bdea57ae0354639e5800c44e8cbc66e856486fd",
+    "ampliacion_recompensa/recompensa.py": "b37965015d73b6d4986f310d7f7891d9941c822a8c29a4f73d223ed9a2dfd774",
+    "ampliacion_recompensa/config_recompensa.json": "21847ce9e340a684ebf067b86ae729aed2324b77d41f06463b14f258f2b86c4c",
+    "ampliacion_metricas_contexto/medir.py": "831c527745ed7b2d9d2218eb0f2bbac30cc71768f4f8af66bf48c98cee674e8e",
+    "ampliacion_ejecucion_simulada/simular.py": "fe3c75ecf6d23a0252b8b101a98d939d40b31d764cc58bd3244a2752a783e1cd",
+    "ampliacion_parametrizacion/parametrizar.py": "7da3a9f332922f4063597a49d546afd7cd00e01cddb020e0c68e84c5874a9607",
+    "mano_rehabilitacion.osim": "e6dec2ed949f53ff92d07dbd447f7e989077c51388236565eaa0a372403deae4",
+    "ampliacion_parametrizacion/objetivos_nominales_40_60_80/catalogo.json": "3ab5faa4cc8c54131d637e046807605b58b5f53e7dcbcedf4156d293cafadf18",
+    "ampliacion_parametrizacion/objetivos_nominales_40_60_80/cierre_apertura_mano_nivel_40.json": "65971bb4997fa6d58816a548b1392e3f5260d77a41040049cb33bc1ae016ebb9",
+    "ampliacion_parametrizacion/objetivos_nominales_40_60_80/cierre_apertura_mano_nivel_40.mot": "642867ec1874b0f8123aa3daaaa12b3515416f34e25665f617f140616661f54f",
+    "ampliacion_parametrizacion/objetivos_nominales_40_60_80/cierre_apertura_mano_nivel_60.json": "494f130458374fa4180c1159508a581cc93d56735c2ee6e4358614906dde0b82",
+    "ampliacion_parametrizacion/objetivos_nominales_40_60_80/cierre_apertura_mano_nivel_60.mot": "8f62baa21ab0494e618ff3423d1afa76cef6b8a8222f771e5dc5d704b6fd1b80",
+    "ampliacion_parametrizacion/objetivos_nominales_40_60_80/cierre_apertura_mano_nivel_80.json": "e53cf285b84fb335395f606bb336d570a4a4f2c20cb8188f46a3a6fb39ae4060",
+    "ampliacion_parametrizacion/objetivos_nominales_40_60_80/cierre_apertura_mano_nivel_80.mot": "94228469de3e2688e7e0756422756ae2c6adf460c11510025d0bedf7e2f969b0",
+    "ampliacion_parametrizacion/objetivos_nominales_40_60_80/posicion_mesa_nivel_40.json": "9f5ab1b03c0f11c90e095442f62a158c4a39b04547b1fbc9a272f62c5fc64339",
+    "ampliacion_parametrizacion/objetivos_nominales_40_60_80/posicion_mesa_nivel_40.mot": "8adc9b519edadbbad9796a65a2025ad5f107d463ab88874c734fb63edcbd9fde",
+    "ampliacion_parametrizacion/objetivos_nominales_40_60_80/posicion_mesa_nivel_60.json": "7a407558e9371045a9aa521f8641fdf2b3ae8f516bfa006a2b890ffd68eb4a62",
+    "ampliacion_parametrizacion/objetivos_nominales_40_60_80/posicion_mesa_nivel_60.mot": "679b948e9af78207816bad2dafca9e4c207e87ea693b901d0903ad70df023aca",
+    "ampliacion_parametrizacion/objetivos_nominales_40_60_80/posicion_mesa_nivel_80.json": "47a18b319fc0b7d7a01e7717e8c882d63860310fc020b73d4760cf9bea5b3927",
+    "ampliacion_parametrizacion/objetivos_nominales_40_60_80/posicion_mesa_nivel_80.mot": "cbc78bb43f92069e65541e81bc01921f34f6084870396f2cdf0fcd7538a42b6b",
+    "ampliacion_parametrizacion/objetivos_nominales_40_60_80/puno_gancho_nivel_40.json": "2140d7ab6e242f78dd149e3d2bfc2116186b5daf18171a59f2a00f1eb71b6880",
+    "ampliacion_parametrizacion/objetivos_nominales_40_60_80/puno_gancho_nivel_40.mot": "5f17758f5b5da23b81fdfd11c410401ada44436a174f4c5f96a3cfbdb4654490",
+    "ampliacion_parametrizacion/objetivos_nominales_40_60_80/puno_gancho_nivel_60.json": "220a22a29d52df6788b15960666bd4ab0caa888e2532c67e17647dfabc317096",
+    "ampliacion_parametrizacion/objetivos_nominales_40_60_80/puno_gancho_nivel_60.mot": "bb31388c171a83175f37e6d89d48429edacafe775fcdebaeca11bfe4d4358271",
+    "ampliacion_parametrizacion/objetivos_nominales_40_60_80/puno_gancho_nivel_80.json": "512acfb331cd7f03910531f9077af50dd467f43d7bb4a4a881fd16e5a15b3d81",
+    "ampliacion_parametrizacion/objetivos_nominales_40_60_80/puno_gancho_nivel_80.mot": "6b6b41564db319521f4373361894e64feb75c13d092f61b4d729779f3d3242a6",
+    "ampliacion_parametrizacion/objetivos_nominales_40_60_80/puno_recto_nivel_40.json": "a7c09cf32fb6af1853f883f4f735f14bdef31c04f176bd6bb54d9438750d9890",
+    "ampliacion_parametrizacion/objetivos_nominales_40_60_80/puno_recto_nivel_40.mot": "449203ca1efe6301638242a488914dcd917fdddf80e1b11de5f2a225684af469",
+    "ampliacion_parametrizacion/objetivos_nominales_40_60_80/puno_recto_nivel_60.json": "7cf075e1d8c668276e263bc3800c6883c4778511c3e8782eaae8cfd9140ee79e",
+    "ampliacion_parametrizacion/objetivos_nominales_40_60_80/puno_recto_nivel_60.mot": "5f23f12707208aa72d251ba9861d8b551d6ba730d29f0a79da471ab7c15cc45f",
+    "ampliacion_parametrizacion/objetivos_nominales_40_60_80/puno_recto_nivel_80.json": "d328e5033050054a5fc711dbfa644d90cb02a63d228c0dca0b7fb8a80f351750",
+    "ampliacion_parametrizacion/objetivos_nominales_40_60_80/puno_recto_nivel_80.mot": "ede199b3eaf2ab5d2b90ab6186f8cdb3edc8f251c65f799750b538e0c9cbc258"
+  },
+  "python": "3.13.1",
+  "numpy": "2.5.5",
+  "bloques": [
+    {
+      "error_paridad": 8.779643678735738e-13,
+      "version_opensim": "version 4.6-2026-06-22-85aaf64, build date 18:27:42 Jun 22 2026",
+      "segundos": 350.2869034000032
+    },
+    {
+      "error_paridad": null,
+      "version_opensim": "version 4.6-2026-06-22-85aaf64, build date 18:27:42 Jun 22 2026",
+      "segundos": 320.0273884000053
+    },
+    {
+      "error_paridad": null,
+      "version_opensim": "version 4.6-2026-06-22-85aaf64, build date 18:27:42 Jun 22 2026",
+      "segundos": 322.3846310999943
+    },
+    {
+      "error_paridad": null,
+      "version_opensim": "version 4.6-2026-06-22-85aaf64, build date 18:27:42 Jun 22 2026",
+      "segundos": 320.3034035000019
+    },
+    {
+      "error_paridad": null,
+      "version_opensim": "version 4.6-2026-06-22-85aaf64, build date 18:27:42 Jun 22 2026",
+      "segundos": 326.1275797999988
+    },
+    {
+      "error_paridad": null,
+      "version_opensim": "version 4.6-2026-06-22-85aaf64, build date 18:27:42 Jun 22 2026",
+      "segundos": 325.57292010000674
+    },
+    {
+      "error_paridad": null,
+      "version_opensim": "version 4.6-2026-06-22-85aaf64, build date 18:27:42 Jun 22 2026",
+      "segundos": 255.12215290000313
+    },
+    {
+      "error_paridad": null,
+      "version_opensim": "version 4.6-2026-06-22-85aaf64, build date 18:27:42 Jun 22 2026",
+      "segundos": 255.41692879999755
+    },
+    {
+      "error_paridad": null,
+      "version_opensim": "version 4.6-2026-06-22-85aaf64, build date 18:27:42 Jun 22 2026",
+      "segundos": 252.05230219999794
+    },
+    {
+      "error_paridad": null,
+      "version_opensim": "version 4.6-2026-06-22-85aaf64, build date 18:27:42 Jun 22 2026",
+      "segundos": 252.52842919999966
+    },
+    {
+      "error_paridad": null,
+      "version_opensim": "version 4.6-2026-06-22-85aaf64, build date 18:27:42 Jun 22 2026",
+      "segundos": 254.09452829998918
+    },
+    {
+      "error_paridad": null,
+      "version_opensim": "version 4.6-2026-06-22-85aaf64, build date 18:27:42 Jun 22 2026",
+      "segundos": 253.66735020000488
+    },
+    {
+      "error_paridad": null,
+      "version_opensim": "version 4.6-2026-06-22-85aaf64, build date 18:27:42 Jun 22 2026",
+      "segundos": 214.71442239999305
+    },
+    {
+      "error_paridad": null,
+      "version_opensim": "version 4.6-2026-06-22-85aaf64, build date 18:27:42 Jun 22 2026",
+      "segundos": 213.9035428000061
+    },
+    {
+      "error_paridad": null,
+      "version_opensim": "version 4.6-2026-06-22-85aaf64, build date 18:27:42 Jun 22 2026",
+      "segundos": 214.71214640000835
+    },
+    {
+      "error_paridad": null,
+      "version_opensim": "version 4.6-2026-06-22-85aaf64, build date 18:27:42 Jun 22 2026",
+      "segundos": 213.37030599999707
+    },
+    {
+      "error_paridad": null,
+      "version_opensim": "version 4.6-2026-06-22-85aaf64, build date 18:27:42 Jun 22 2026",
+      "segundos": 212.99654409999494
+    },
+    {
+      "error_paridad": null,
+      "version_opensim": "version 4.6-2026-06-22-85aaf64, build date 18:27:42 Jun 22 2026",
+      "segundos": 209.39690960000735
+    },
+    {
+      "error_paridad": null,
+      "version_opensim": "version 4.6-2026-06-22-85aaf64, build date 18:27:42 Jun 22 2026",
+      "segundos": 193.83751979999943
+    },
+    {
+      "error_paridad": null,
+      "version_opensim": "version 4.6-2026-06-22-85aaf64, build date 18:27:42 Jun 22 2026",
+      "segundos": 194.11973510000098
+    },
+    {
+      "error_paridad": null,
+      "version_opensim": "version 4.6-2026-06-22-85aaf64, build date 18:27:42 Jun 22 2026",
+      "segundos": 192.67276980000315
+    },
+    {
+      "error_paridad": null,
+      "version_opensim": "version 4.6-2026-06-22-85aaf64, build date 18:27:42 Jun 22 2026",
+      "segundos": 191.3411907000118
+    },
+    {
+      "error_paridad": null,
+      "version_opensim": "version 4.6-2026-06-22-85aaf64, build date 18:27:42 Jun 22 2026",
+      "segundos": 191.52408040000591
+    },
+    {
+      "error_paridad": null,
+      "version_opensim": "version 4.6-2026-06-22-85aaf64, build date 18:27:42 Jun 22 2026",
+      "segundos": 182.21074070000031
+    }
+  ],
+  "tablas": {
+    "decisiones.csv": {
+      "filas": 23040,
+      "sha256": "5ac241495bb65112842914d6ce49c5391f90fcbc9512908a0f611123bcd5525e"
+    },
+    "metricas_articulares.csv": {
+      "filas": 331776,
+      "sha256": "0e27d49e5c59a5db0e38b06cc701bc69b61c193aef0575c1d739d0ebeeb4abc2"
+    },
+    "resumen.csv": {
+      "filas": 200,
+      "sha256": "3f145b533445a75dc4b760406f126e075b67bb92a304fa0a500ed5ec543c0838"
+    },
+    "contrastes.csv": {
+      "filas": 12,
+      "sha256": "bc64995ddcdd0fa3454496e1b572aa8a4bb2c514aa15bdfecf16d55c69b7ef03"
+    }
+  },
+  "sha256_insumos_con_rutas_relativas": {
+    "ampliacion_parametrizacion/objetivos_nominales_40_60_80/cierre_apertura_mano_nivel_40.json": "f111bd11f959a8f4d21b91cb6371d5abd25505030e6ea6152b9d92efd11e6c60",
+    "ampliacion_parametrizacion/objetivos_nominales_40_60_80/cierre_apertura_mano_nivel_60.json": "5cd29da27bd0b6ce711276a24d4959a15d9a2ddc130f99668c223ff178045177",
+    "ampliacion_parametrizacion/objetivos_nominales_40_60_80/cierre_apertura_mano_nivel_80.json": "dab6465294c7fca58388e6f9def2ec1fd9d7acbf0c6edd362bf3bafeb5790997",
+    "ampliacion_parametrizacion/objetivos_nominales_40_60_80/posicion_mesa_nivel_40.json": "14f24c461db4c337c3cac1443d39900616a35e0b05d42d2a0906f4fe77ec6a46",
+    "ampliacion_parametrizacion/objetivos_nominales_40_60_80/posicion_mesa_nivel_60.json": "406bb65e536c74e504d854336a9e727cbcbd148a3d132124f6ea78d9d95838ca",
+    "ampliacion_parametrizacion/objetivos_nominales_40_60_80/posicion_mesa_nivel_80.json": "28ce96d213a373ec07309c9045ad664953f1298b7391563c31ba4b38c5a3355d",
+    "ampliacion_parametrizacion/objetivos_nominales_40_60_80/puno_gancho_nivel_40.json": "bc83b0dfb40c5d8ee13b168cdff27e7a2aaedac60900d5693e6a860786b99cd2",
+    "ampliacion_parametrizacion/objetivos_nominales_40_60_80/puno_gancho_nivel_60.json": "2b3b8fcc8b2a17eff08a40e4eb0dce6402991990006a6d5b008b36feadc21356",
+    "ampliacion_parametrizacion/objetivos_nominales_40_60_80/puno_gancho_nivel_80.json": "59ec610275f830acdc5ed14c9a9ed2df538293e8af4314ac1f47af45ad41a890",
+    "ampliacion_parametrizacion/objetivos_nominales_40_60_80/puno_recto_nivel_40.json": "40b6234e5fcaf2e8f2fafb993e65f0a0e70763f1c3591640b530f91d1846ac8d",
+    "ampliacion_parametrizacion/objetivos_nominales_40_60_80/puno_recto_nivel_60.json": "558ec09c3c7f8f8b33985a4ba29ec4c23b3c93afa2c68fb1232c9db548dc7327",
+    "ampliacion_parametrizacion/objetivos_nominales_40_60_80/puno_recto_nivel_80.json": "05c7119a73d2b3922319b39b3dd1d4be3cff0f3605790ad5edeac4e78d831601"
+  }
+}

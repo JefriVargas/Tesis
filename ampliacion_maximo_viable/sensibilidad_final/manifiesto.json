@@ -1,0 +1,33 @@
+{
+  "paridad": [
+    {
+      "calidad": 1.0318412790866205e-12,
+      "contexto": 1.1048939541069558e-11,
+      "fatiga": 1.5727003033205733e-14
+    }
+  ],
+  "variantes_entrenadas": {
+    "calidad_075": {
+      "umbral_calidad": 0.75
+    },
+    "calidad_085": {
+      "umbral_calidad": 0.85
+    },
+    "fallo_050": {
+      "recompensa_fallo": -0.5
+    },
+    "fallo_150": {
+      "recompensa_fallo": -1.5
+    }
+  },
+  "variantes_reclasificadas": [
+    0.7,
+    0.9
+  ],
+  "bloques": 24,
+  "sha256": {
+    "contrastes.csv": "98805c1928f16f283854b4e48ed45c94f4f90023af21e1fbb96c0469d8668b5b",
+    "decisiones.csv": "469f5fd762f8f2dda861660e437efa46d9f66135bd71ab7e9fb4acf4374ba140",
+    "resumen.csv": "6e51cf9cfa512ce8d33d277f5c60f0580bf2b8a6e74b375cc314f146c1d0e1ca"
+  }
+}

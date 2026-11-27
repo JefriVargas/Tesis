@@ -1,0 +1,74 @@
+[
+  {
+    "ejercicio": "cierre_apertura_mano",
+    "nivel_preliminar": "40",
+    "mot": "cierre_apertura_mano_nivel_40.mot",
+    "metadatos": "cierre_apertura_mano_nivel_40.json"
+  },
+  {
+    "ejercicio": "cierre_apertura_mano",
+    "nivel_preliminar": "60",
+    "mot": "cierre_apertura_mano_nivel_60.mot",
+    "metadatos": "cierre_apertura_mano_nivel_60.json"
+  },
+  {
+    "ejercicio": "cierre_apertura_mano",
+    "nivel_preliminar": "80",
+    "mot": "cierre_apertura_mano_nivel_80.mot",
+    "metadatos": "cierre_apertura_mano_nivel_80.json"
+  },
+  {
+    "ejercicio": "posicion_mesa",
+    "nivel_preliminar": "40",
+    "mot": "posicion_mesa_nivel_40.mot",
+    "metadatos": "posicion_mesa_nivel_40.json"
+  },
+  {
+    "ejercicio": "posicion_mesa",
+    "nivel_preliminar": "60",
+    "mot": "posicion_mesa_nivel_60.mot",
+    "metadatos": "posicion_mesa_nivel_60.json"
+  },
+  {
+    "ejercicio": "posicion_mesa",
+    "nivel_preliminar": "80",
+    "mot": "posicion_mesa_nivel_80.mot",
+    "metadatos": "posicion_mesa_nivel_80.json"
+  },
+  {
+    "ejercicio": "puno_gancho",
+    "nivel_preliminar": "40",
+    "mot": "puno_gancho_nivel_40.mot",
+    "metadatos": "puno_gancho_nivel_40.json"
+  },
+  {
+    "ejercicio": "puno_gancho",
+    "nivel_preliminar": "60",
+    "mot": "puno_gancho_nivel_60.mot",
+    "metadatos": "puno_gancho_nivel_60.json"
+  },
+  {
+    "ejercicio": "puno_gancho",
+    "nivel_preliminar": "80",
+    "mot": "puno_gancho_nivel_80.mot",
+    "metadatos": "puno_gancho_nivel_80.json"
+  },
+  {
+    "ejercicio": "puno_recto",
+    "nivel_preliminar": "40",
+    "mot": "puno_recto_nivel_40.mot",
+    "metadatos": "puno_recto_nivel_40.json"
+  },
+  {
+    "ejercicio": "puno_recto",
+    "nivel_preliminar": "60",
+    "mot": "puno_recto_nivel_60.mot",
+    "metadatos": "puno_recto_nivel_60.json"
+  },
+  {
+    "ejercicio": "puno_recto",
+    "nivel_preliminar": "80",
+    "mot": "puno_recto_nivel_80.mot",
+    "metadatos": "puno_recto_nivel_80.json"
+  }
+]

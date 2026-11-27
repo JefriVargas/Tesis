@@ -1,0 +1,9 @@
+__pycache__/
+.venv/
+*.log
+/ampliacion_maximo_viable/resultados/decisiones.csv
+/ampliacion_maximo_viable/resultados/metricas_articulares.csv
+/ampliacion_maximo_viable/sensibilidad_final/decisiones.csv
+/ampliacion_maximo_viable/reproduccion*/
+/ampliacion_maximo_viable/sensibilidad_repetida*/
+/tablas/

@@ -1,0 +1,21 @@
+{
+  "schema_version": 1,
+  "modelo": "3CC",
+  "referencia_fdp_n": 132.0,
+  "fuente_referencia_fdp": "Nimbarte, Kaz y Li (2008), Methods, 13.2 N como 10% del potencial del FDP del índice. https://doi.org/10.1186/1749-799X-3-27",
+  "fuente_cargas": "Greenwald et al. (1994), Tabla 1, condición de 0 g de contrapeso extensor. https://doi.org/10.1016/0363-5023(94)90272-0",
+  "fuerza_referencia_por_ejercicio_n": {
+    "cierre_apertura_mano": 4.2,
+    "posicion_mesa": 19.0,
+    "puno_gancho": 13.0,
+    "puno_recto": 7.9
+  },
+  "fuente_tasas": "Frey-Law, Looft y Heitsman (2012), Tabla 1, hand/grip; Xia y Frey Law (2008), control básico.",
+  "parametros_s_inv": {
+    "fatiga": 0.00980,
+    "recuperacion": 0.00064,
+    "desarrollo": 10.0,
+    "relajacion": 10.0
+  },
+  "paso_maximo_s": 0.01
+}

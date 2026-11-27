@@ -1,0 +1,1201 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<OpenSimDocument Version="40000">
+  <Model name="mano_rehabilitacion_cinematica">
+    <gravity>0 -9.80665 0</gravity>
+    <credits>Fases 1-3: esqueleto F1, actuadores musculares y marcadores NO VALIDADOS, perfiles cinemáticos impuestos.</credits>
+    <publications>No es un modelo anatomico validado. Ver documentacion/ALCANCE_Y_LIMITACIONES.md</publications>
+    <length_units>meters</length_units>
+    <force_units>N</force_units>
+    <Ground name="ground"/>
+    <BodySet name="bodyset">
+      <objects>
+        <Body name="radio_derecho">
+          <attached_geometry>
+            <Mesh name="geo_radio_derecho">
+              <socket_frame>..</socket_frame>
+              <scale_factors>1 1 1</scale_factors>
+              <Appearance>
+                <opacity>1</opacity>
+                <color>0.70 0.78 0.90</color>
+              </Appearance>
+              <mesh_file>radio_derecho.obj</mesh_file>
+            </Mesh>
+          </attached_geometry>
+          <mass>0.068942096773</mass>
+          <mass_center>6.68066606936e-05 -0.00481007956994 6.39903649601e-20</mass_center>
+          <inertia>0.000334091364222 2.58637533412e-06 0.000334895397223 4.60512429094e-06 2.25252052264e-23 -1.08805333569e-23</inertia>
+        </Body>
+        <Body name="cubito_derecho">
+          <attached_geometry>
+            <Mesh name="geo_cubito_derecho">
+              <socket_frame>..</socket_frame>
+              <scale_factors>1 1 1</scale_factors>
+              <Appearance>
+                <opacity>1</opacity>
+                <color>0.70 0.78 0.90</color>
+              </Appearance>
+              <mesh_file>cubito_derecho.obj</mesh_file>
+            </Mesh>
+          </attached_geometry>
+          <mass>0.0500193092032</mass>
+          <mass_center>6.68066606936e-05 -0.00478781068304 7.93786840223e-20</mass_center>
+          <inertia>0.000240015638053 1.35751019173e-06 0.00024036638118 3.33076191082e-06 5.77979105469e-24 1.13166724681e-22</inertia>
+        </Body>
+        <Body name="escafoides">
+          <attached_geometry>
+            <Mesh name="geo_escafoides">
+              <socket_frame>..</socket_frame>
+              <scale_factors>1 1 1</scale_factors>
+              <Appearance>
+                <opacity>1</opacity>
+                <color>0.94 0.79 0.60</color>
+              </Appearance>
+              <mesh_file>escafoides.obj</mesh_file>
+            </Mesh>
+          </attached_geometry>
+          <mass>0.00516973420693</mass>
+          <mass_center>-5.38332253901e-07 -1.16239748753e-08 3.92796276904e-07</mass_center>
+          <inertia>1.7805615338e-07 1.56241741547e-07 2.29583873942e-07 -2.09746263327e-13 -4.9076035314e-12 -1.49904219359e-12</inertia>
+        </Body>
+        <Body name="semilunar">
+          <attached_geometry>
+            <Mesh name="geo_semilunar">
+              <socket_frame>..</socket_frame>
+              <scale_factors>1 1 1</scale_factors>
+              <Appearance>
+                <opacity>1</opacity>
+                <color>0.94 0.79 0.60</color>
+              </Appearance>
+              <mesh_file>semilunar.obj</mesh_file>
+            </Mesh>
+          </attached_geometry>
+          <mass>0.00465305152676</mass>
+          <mass_center>-8.26615398938e-07 -4.79646366255e-09 2.36405362916e-07</mass_center>
+          <inertia>1.39772817007e-07 1.39766155354e-07 1.92882123454e-07 1.58341520645e-14 -2.90294668115e-12 1.81911718712e-13</inertia>
+        </Body>
+        <Body name="piramidal">
+          <attached_geometry>
+            <Mesh name="geo_piramidal">
+              <socket_frame>..</socket_frame>
+              <scale_factors>1 1 1</scale_factors>
+              <Appearance>
+                <opacity>1</opacity>
+                <color>0.94 0.79 0.60</color>
+              </Appearance>
+              <mesh_file>piramidal.obj</mesh_file>
+            </Mesh>
+          </attached_geometry>
+          <mass>0.00383084115807</mass>
+          <mass_center>-3.91682956064e-07 -2.3736440898e-08 1.64875380547e-09</mass_center>
+          <inertia>1.01855022425e-07 1.01857524164e-07 1.22244471975e-07 -1.65375464057e-13 -1.5152623874e-14 -4.24319309071e-15</inertia>
+        </Body>
+        <Body name="pisiforme">
+          <attached_geometry>
+            <Mesh name="geo_pisiforme">
+              <socket_frame>..</socket_frame>
+              <scale_factors>1 1 1</scale_factors>
+              <Appearance>
+                <opacity>1</opacity>
+                <color>0.94 0.79 0.60</color>
+              </Appearance>
+              <mesh_file>pisiforme.obj</mesh_file>
+            </Mesh>
+          </attached_geometry>
+          <mass>0.00100875411879</mass>
+          <mass_center>8.26970528074e-08 -1.95926332608e-08 3.92533919195e-07</mass_center>
+          <inertia>1.25453425988e-08 1.03302732134e-08 1.22847060075e-08 7.6702576319e-15 9.98246681107e-14 -1.79462215558e-13</inertia>
+        </Body>
+        <Body name="trapecio">
+          <attached_geometry>
+            <Mesh name="geo_trapecio">
+              <socket_frame>..</socket_frame>
+              <scale_factors>1 1 1</scale_factors>
+              <Appearance>
+                <opacity>1</opacity>
+                <color>0.94 0.79 0.60</color>
+              </Appearance>
+              <mesh_file>trapecio.obj</mesh_file>
+            </Mesh>
+          </attached_geometry>
+          <mass>0.00424000341168</mass>
+          <mass_center>-5.88796790218e-07 3.89857940934e-09 -3.06163796175e-07</mass_center>
+          <inertia>1.12250089494e-07 1.28320307913e-07 1.53076862196e-07 5.18181579321e-14 4.14338692003e-12 -2.37697343676e-13</inertia>
+        </Body>
+        <Body name="trapezoide">
+          <attached_geometry>
+            <Mesh name="geo_trapezoide">
+              <socket_frame>..</socket_frame>
+              <scale_factors>1 1 1</scale_factors>
+              <Appearance>
+                <opacity>1</opacity>
+                <color>0.94 0.79 0.60</color>
+              </Appearance>
+              <mesh_file>trapezoide.obj</mesh_file>
+            </Mesh>
+          </attached_geometry>
+          <mass>0.00337544488518</mass>
+          <mass_center>-4.6305101167e-07 -3.59159616819e-09 4.24115933517e-07</mass_center>
+          <inertia>8.88766160309e-08 7.72560225738e-08 9.91150865404e-08 -7.39927018354e-14 -2.66517297005e-12 -8.29790295531e-13</inertia>
+        </Body>
+        <Body name="grande">
+          <attached_geometry>
+            <Mesh name="geo_grande">
+              <socket_frame>..</socket_frame>
+              <scale_factors>1 1 1</scale_factors>
+              <Appearance>
+                <opacity>1</opacity>
+                <color>0.94 0.79 0.60</color>
+              </Appearance>
+              <mesh_file>grande.obj</mesh_file>
+            </Mesh>
+          </attached_geometry>
+          <mass>0.00760163337616</mass>
+          <mass_center>-3.77502846775e-07 -3.55160745813e-08 3.56752601811e-07</mass_center>
+          <inertia>3.58685524288e-07 2.83021697272e-07 4.57071858747e-07 9.81337966556e-14 -2.48108974267e-12 2.77202993271e-12</inertia>
+        </Body>
+        <Body name="ganchoso">
+          <attached_geometry>
+            <Mesh name="geo_ganchoso">
+              <socket_frame>..</socket_frame>
+              <scale_factors>1 1 1</scale_factors>
+              <Appearance>
+                <opacity>1</opacity>
+                <color>0.94 0.79 0.60</color>
+              </Appearance>
+              <mesh_file>ganchoso.obj</mesh_file>
+            </Mesh>
+          </attached_geometry>
+          <mass>0.00653535461586</mass>
+          <mass_center>-8.09778323394e-08 5.45777960706e-08 1.69532313675e-07</mass_center>
+          <inertia>2.46421530415e-07 2.46429536261e-07 3.12002328351e-07 1.27635155912e-13 -3.87644422789e-13 1.18952025111e-12</inertia>
+        </Body>
+        <Body name="metacarpiano_pulgar">
+          <attached_geometry>
+            <Mesh name="geo_metacarpiano_pulgar">
+              <socket_frame>..</socket_frame>
+              <scale_factors>1 1 1</scale_factors>
+              <Appearance>
+                <opacity>1</opacity>
+                <color>0.76 0.85 0.67</color>
+              </Appearance>
+              <mesh_file>metacarpiano_pulgar.obj</mesh_file>
+            </Mesh>
+          </attached_geometry>
+          <mass>0.00719851985041</mass>
+          <mass_center>0.000601259946242 -0.00115798211869 1.91516364878e-20</mass_center>
+          <inertia>2.0662987768e-06 6.30918837285e-07 2.62486341692e-06 1.0203916127e-06 -3.27752947672e-24 -1.15053683516e-24</inertia>
+        </Body>
+        <Body name="metacarpiano_indice">
+          <attached_geometry>
+            <Mesh name="geo_metacarpiano_indice">
+              <socket_frame>..</socket_frame>
+              <scale_factors>1 1 1</scale_factors>
+              <Appearance>
+                <opacity>1</opacity>
+                <color>0.76 0.85 0.67</color>
+              </Appearance>
+              <mesh_file>metacarpiano_indice.obj</mesh_file>
+            </Mesh>
+          </attached_geometry>
+          <mass>0.00711992345646</mass>
+          <mass_center>0.000178151095183 -0.00151428430906 3.09808803465e-20</mass_center>
+          <inertia>3.4417248824e-06 1.30872591126e-07 3.51142778515e-06 3.94978869836e-07 1.47002644137e-25 5.34207303112e-24</inertia>
+        </Body>
+        <Body name="metacarpiano_medio">
+          <attached_geometry>
+            <Mesh name="geo_metacarpiano_medio">
+              <socket_frame>..</socket_frame>
+              <scale_factors>1 1 1</scale_factors>
+              <Appearance>
+                <opacity>1</opacity>
+                <color>0.76 0.85 0.67</color>
+              </Appearance>
+              <mesh_file>metacarpiano_medio.obj</mesh_file>
+            </Mesh>
+          </attached_geometry>
+          <mass>0.00756190321027</mass>
+          <mass_center>8.90755475915e-05 -0.00162562874354 5.10476805187e-20</mass_center>
+          <inertia>4.20570540204e-06 1.0246085653e-07 4.24582402295e-06 2.2551240491e-07 -3.96438504895e-25 -3.35786359355e-24</inertia>
+        </Body>
+        <Body name="metacarpiano_anular">
+          <attached_geometry>
+            <Mesh name="geo_metacarpiano_anular">
+              <socket_frame>..</socket_frame>
+              <scale_factors>1 1 1</scale_factors>
+              <Appearance>
+                <opacity>1</opacity>
+                <color>0.76 0.85 0.67</color>
+              </Appearance>
+              <mesh_file>metacarpiano_anular.obj</mesh_file>
+            </Mesh>
+          </attached_geometry>
+          <mass>0.00645545907147</mass>
+          <mass_center>-8.90755475915e-05 -0.00155882208285 5.55258623962e-20</mass_center>
+          <inertia>3.30234361647e-06 7.765555687e-08 3.32897316084e-06 -1.84871551328e-07 5.71223851378e-25 1.18193382152e-23</inertia>
+        </Body>
+        <Body name="metacarpiano_menique">
+          <attached_geometry>
+            <Mesh name="geo_metacarpiano_menique">
+              <socket_frame>..</socket_frame>
+              <scale_factors>1 1 1</scale_factors>
+              <Appearance>
+                <opacity>1</opacity>
+                <color>0.76 0.85 0.67</color>
+              </Appearance>
+              <mesh_file>metacarpiano_menique.obj</mesh_file>
+            </Mesh>
+          </attached_geometry>
+          <mass>0.00505369148201</mass>
+          <mass_center>-0.000133613321387 -0.00142520876146 5.4559498108e-21</mass_center>
+          <inertia>2.16124515641e-06 6.36717795296e-08 2.19148092798e-06 -1.98391176533e-07 -4.23736733113e-25 -1.97934771849e-24</inertia>
+        </Body>
+        <Body name="falange_proximal_pulgar">
+          <attached_geometry>
+            <Mesh name="geo_falange_proximal_pulgar">
+              <socket_frame>..</socket_frame>
+              <scale_factors>1 1 1</scale_factors>
+              <Appearance>
+                <opacity>1</opacity>
+                <color>0.96 0.87 0.72</color>
+              </Appearance>
+              <mesh_file>falange_proximal_pulgar.obj</mesh_file>
+            </Mesh>
+          </attached_geometry>
+          <mass>0.00253656919322</mass>
+          <mass_center>0.000244957755877 -0.000712604380732 2.98926950964e-20</mass_center>
+          <inertia>2.78199153676e-07 5.21506079765e-08 3.15092267567e-07 8.81163766184e-08 -1.86067142192e-25 -5.63616256897e-25</inertia>
+        </Body>
+        <Body name="falange_distal_pulgar">
+          <attached_geometry>
+            <Mesh name="geo_falange_distal_pulgar">
+              <socket_frame>..</socket_frame>
+              <scale_factors>1 1 1</scale_factors>
+              <Appearance>
+                <opacity>1</opacity>
+                <color>0.96 0.87 0.72</color>
+              </Appearance>
+              <mesh_file>falange_distal_pulgar.obj</mesh_file>
+            </Mesh>
+          </attached_geometry>
+          <mass>0.000910529445578</mass>
+          <mass_center>0.000155882208285 -0.000512184398651 1.51410188979e-20</mass_center>
+          <inertia>5.14866197286e-08 8.37724480094e-09 5.71238127238e-08 1.44596028403e-08 3.17681431303e-26 -1.03828087784e-25</inertia>
+        </Body>
+        <Body name="falange_proximal_indice">
+          <attached_geometry>
+            <Mesh name="geo_falange_proximal_indice">
+              <socket_frame>..</socket_frame>
+              <scale_factors>1 1 1</scale_factors>
+              <Appearance>
+                <opacity>1</opacity>
+                <color>0.96 0.87 0.72</color>
+              </Appearance>
+              <mesh_file>falange_proximal_indice.obj</mesh_file>
+            </Mesh>
+          </attached_geometry>
+          <mass>0.00289914001329</mass>
+          <mass_center>6.68066606936e-05 -0.000913024362813 3.09095913326e-20</mass_center>
+          <inertia>5.13214927596e-07 2.60463647436e-08 5.22663208425e-07 3.58383571955e-08 -7.21000842323e-26 1.2712369857e-24</inertia>
+        </Body>
+        <Body name="falange_media_indice">
+          <attached_geometry>
+            <Mesh name="geo_falange_media_indice">
+              <socket_frame>..</socket_frame>
+              <scale_factors>1 1 1</scale_factors>
+              <Appearance>
+                <opacity>1</opacity>
+                <color>0.96 0.87 0.72</color>
+              </Appearance>
+              <mesh_file>falange_media_indice.obj</mesh_file>
+            </Mesh>
+          </attached_geometry>
+          <mass>0.00105571873346</mass>
+          <mass_center>4.45377737957e-05 -0.000578991059345 1.63234097132e-20</mass_center>
+          <inertia>7.57607157514e-08 5.25689400682e-09 7.73873274516e-08 5.45565287309e-09 -2.59829021623e-27 -4.42247934972e-26</inertia>
+        </Body>
+        <Body name="falange_distal_indice">
+          <attached_geometry>
+            <Mesh name="geo_falange_distal_indice">
+              <socket_frame>..</socket_frame>
+              <scale_factors>1 1 1</scale_factors>
+              <Appearance>
+                <opacity>1</opacity>
+                <color>0.96 0.87 0.72</color>
+              </Appearance>
+              <mesh_file>falange_distal_indice.obj</mesh_file>
+            </Mesh>
+          </attached_geometry>
+          <mass>0.000481424373964</mass>
+          <mass_center>2.22688868979e-05 -0.00042310885106 1.25285000637e-20</mass_center>
+          <inertia>1.85437487135e-08 1.41364447238e-09 1.88807374092e-08 9.04088834947e-10 2.18460517948e-28 1.16934140038e-25</inertia>
+        </Body>
+        <Body name="falange_proximal_medio">
+          <attached_geometry>
+            <Mesh name="geo_falange_proximal_medio">
+              <socket_frame>..</socket_frame>
+              <scale_factors>1 1 1</scale_factors>
+              <Appearance>
+                <opacity>1</opacity>
+                <color>0.96 0.87 0.72</color>
+              </Appearance>
+              <mesh_file>falange_proximal_medio.obj</mesh_file>
+            </Mesh>
+          </attached_geometry>
+          <mass>0.00310297669769</mass>
+          <mass_center>6.66441205608e-21 -0.000979831023506 1.99932361682e-20</mass_center>
+          <inertia>6.31178115342e-07 2.50709756466e-08 6.38484006385e-07 -1.06427077796e-25 6.86624531904e-26 6.8776808007e-25</inertia>
+        </Body>
+        <Body name="falange_media_medio">
+          <attached_geometry>
+            <Mesh name="geo_falange_media_medio">
+              <socket_frame>..</socket_frame>
+              <scale_factors>1 1 1</scale_factors>
+              <Appearance>
+                <opacity>1</opacity>
+                <color>0.96 0.87 0.72</color>
+              </Appearance>
+              <mesh_file>falange_media_medio.obj</mesh_file>
+            </Mesh>
+          </attached_geometry>
+          <mass>0.00113357902929</mass>
+          <mass_center>4.56066907985e-21 -0.00062352883314 2.12831223726e-20</mass_center>
+          <inertia>9.40110741595e-08 5.19397875749e-09 9.53070337167e-08 8.83263690739e-26 1.17803228513e-27 -4.05140296434e-25</inertia>
+        </Body>
+        <Body name="falange_distal_medio">
+          <attached_geometry>
+            <Mesh name="geo_falange_distal_medio">
+              <socket_frame>..</socket_frame>
+              <scale_factors>1 1 1</scale_factors>
+              <Appearance>
+                <opacity>1</opacity>
+                <color>0.96 0.87 0.72</color>
+              </Appearance>
+              <mesh_file>falange_distal_medio.obj</mesh_file>
+            </Mesh>
+          </attached_geometry>
+          <mass>0.000506062066648</mass>
+          <mass_center>-4.25662447453e-21 -0.000445377737957 5.10794936944e-21</mass_center>
+          <inertia>2.15348246334e-08 1.43597128448e-09 2.18390404919e-08 1.03836536719e-26 7.32062920045e-27 -3.67446785126e-26</inertia>
+        </Body>
+        <Body name="falange_proximal_anular">
+          <attached_geometry>
+            <Mesh name="geo_falange_proximal_anular">
+              <socket_frame>..</socket_frame>
+              <scale_factors>1 1 1</scale_factors>
+              <Appearance>
+                <opacity>1</opacity>
+                <color>0.96 0.87 0.72</color>
+              </Appearance>
+              <mesh_file>falange_proximal_anular.obj</mesh_file>
+            </Mesh>
+          </attached_geometry>
+          <mass>0.00289484816784</mass>
+          <mass_center>-4.45377737957e-05 -0.000913024362813 3.095541729e-20</mass_center>
+          <inertia>5.12410595334e-07 2.4553012909e-08 5.20390095894e-07 -2.38546939528e-08 3.77449161328e-26 1.36547956851e-24</inertia>
+        </Body>
+        <Body name="falange_media_anular">
+          <attached_geometry>
+            <Mesh name="geo_falange_media_anular">
+              <socket_frame>..</socket_frame>
+              <scale_factors>1 1 1</scale_factors>
+              <Appearance>
+                <opacity>1</opacity>
+                <color>0.96 0.87 0.72</color>
+              </Appearance>
+              <mesh_file>falange_media_anular.obj</mesh_file>
+            </Mesh>
+          </attached_geometry>
+          <mass>0.00101535776496</mass>
+          <mass_center>-4.45377737957e-05 -0.000556722172447 8.4861366224e-21</mass_center>
+          <inertia>6.75015446497e-08 5.05453248757e-09 6.90645834163e-08 -5.02793978761e-09 3.09182425628e-26 6.5380089174e-26</inertia>
+        </Body>
+        <Body name="falange_distal_anular">
+          <attached_geometry>
+            <Mesh name="geo_falange_distal_anular">
+              <socket_frame>..</socket_frame>
+              <scale_factors>1 1 1</scale_factors>
+              <Appearance>
+                <opacity>1</opacity>
+                <color>0.96 0.87 0.72</color>
+              </Appearance>
+              <mesh_file>falange_distal_anular.obj</mesh_file>
+            </Mesh>
+          </attached_geometry>
+          <mass>0.000481424373964</mass>
+          <mass_center>-2.22688868979e-05 -0.00042310885106 2.50570001274e-20</mass_center>
+          <inertia>1.85437487135e-08 1.41364447238e-09 1.88807374092e-08 -9.04088834947e-10 2.7605951666e-27 -5.81154363104e-26</inertia>
+        </Body>
+        <Body name="falange_proximal_menique">
+          <attached_geometry>
+            <Mesh name="geo_falange_proximal_menique">
+              <socket_frame>..</socket_frame>
+              <scale_factors>1 1 1</scale_factors>
+              <Appearance>
+                <opacity>1</opacity>
+                <color>0.96 0.87 0.72</color>
+              </Appearance>
+              <mesh_file>falange_proximal_menique.obj</mesh_file>
+            </Mesh>
+          </attached_geometry>
+          <mass>0.00247732746529</mass>
+          <mass_center>-6.68066606936e-05 -0.000779411041425 3.89550457701e-20</mass_center>
+          <inertia>3.21549498942e-07 2.22312953617e-08 3.29597661042e-07 -2.58457330394e-08 5.81763483289e-26 7.45367033111e-25</inertia>
+        </Body>
+        <Body name="falange_media_menique">
+          <attached_geometry>
+            <Mesh name="geo_falange_media_menique">
+              <socket_frame>..</socket_frame>
+              <scale_factors>1 1 1</scale_factors>
+              <Appearance>
+                <opacity>1</opacity>
+                <color>0.96 0.87 0.72</color>
+              </Appearance>
+              <mesh_file>falange_media_menique.obj</mesh_file>
+            </Mesh>
+          </attached_geometry>
+          <mass>0.000854031279271</mass>
+          <mass_center>-4.45377737957e-05 -0.000467646624855 2.01783352044e-21</mass_center>
+          <inertia>4.0504771737e-08 4.24500793439e-09 4.18130366317e-08 -3.48492009087e-09 -3.47445588794e-26 1.72853179647e-26</inertia>
+        </Body>
+        <Body name="falange_distal_menique">
+          <attached_geometry>
+            <Mesh name="geo_falange_distal_menique">
+              <socket_frame>..</socket_frame>
+              <scale_factors>1 1 1</scale_factors>
+              <Appearance>
+                <opacity>1</opacity>
+                <color>0.96 0.87 0.72</color>
+              </Appearance>
+              <mesh_file>falange_distal_menique.obj</mesh_file>
+            </Mesh>
+          </attached_geometry>
+          <mass>0.000405639604612</mass>
+          <mass_center>-2.22688868979e-05 -0.000356302190366 1.27450050973e-20</mass_center>
+          <inertia>1.12133485724e-08 1.19032452253e-09 1.14965021099e-08 -6.28895626659e-10 4.21834845911e-27 -1.2949200696e-26</inertia>
+        </Body>
+      </objects>
+      <groups/>
+    </BodySet>
+    <JointSet name="jointset">
+      <objects>
+        <WeldJoint name="anclaje_radio">
+          <socket_parent_frame>parent_offset</socket_parent_frame>
+          <socket_child_frame>child_offset</socket_child_frame>
+          <frames>
+            <PhysicalOffsetFrame name="parent_offset">
+              <socket_parent>/ground</socket_parent>
+              <translation>-0.022 -0.265 0</translation>
+              <orientation>0 0 0</orientation>
+            </PhysicalOffsetFrame>
+            <PhysicalOffsetFrame name="child_offset">
+              <socket_parent>/bodyset/radio_derecho</socket_parent>
+              <translation>0.0005 -0.108 0</translation>
+              <orientation>0 0 0</orientation>
+            </PhysicalOffsetFrame>
+          </frames>
+        </WeldJoint>
+        <WeldJoint name="radiocubital_fija_provisional">
+          <socket_parent_frame>parent_offset</socket_parent_frame>
+          <socket_child_frame>child_offset</socket_child_frame>
+          <frames>
+            <PhysicalOffsetFrame name="parent_offset">
+              <socket_parent>/bodyset/radio_derecho</socket_parent>
+              <translation>0.0225 0.084 0</translation>
+              <orientation>0 0 0</orientation>
+            </PhysicalOffsetFrame>
+            <PhysicalOffsetFrame name="child_offset">
+              <socket_parent>/bodyset/cubito_derecho</socket_parent>
+              <translation>-0.0185 0.0845 0</translation>
+              <orientation>0 0 0</orientation>
+            </PhysicalOffsetFrame>
+          </frames>
+        </WeldJoint>
+        <UniversalJoint name="muneca">
+          <socket_parent_frame>parent_offset</socket_parent_frame>
+          <socket_child_frame>child_offset</socket_child_frame>
+          <coordinates>
+            <Coordinate name="muneca_flexion_extension">
+              <default_value>0</default_value>
+              <default_speed_value>0</default_speed_value>
+              <range>-1.2217304764 1.308996939</range>
+              <clamped>true</clamped>
+              <locked>false</locked>
+              <prescribed>false</prescribed>
+              <is_free_to_satisfy_constraints>false</is_free_to_satisfy_constraints>
+            </Coordinate>
+            <Coordinate name="muneca_desviacion">
+              <default_value>0</default_value>
+              <default_speed_value>0</default_speed_value>
+              <range>-0.349065850399 0.523598775598</range>
+              <clamped>true</clamped>
+              <locked>false</locked>
+              <prescribed>false</prescribed>
+              <is_free_to_satisfy_constraints>false</is_free_to_satisfy_constraints>
+            </Coordinate>
+          </coordinates>
+          <frames>
+            <PhysicalOffsetFrame name="parent_offset">
+              <socket_parent>/bodyset/radio_derecho</socket_parent>
+              <translation>0.0115 0.109 0</translation>
+              <orientation>1.57079632679 0 3.14159265359</orientation>
+            </PhysicalOffsetFrame>
+            <PhysicalOffsetFrame name="child_offset">
+              <socket_parent>/bodyset/escafoides</socket_parent>
+              <translation>0.015 -0.014 0</translation>
+              <orientation>1.57079632679 0 3.14159265359</orientation>
+            </PhysicalOffsetFrame>
+          </frames>
+        </UniversalJoint>
+        <WeldJoint name="intercarpiana_fija_semilunar">
+          <socket_parent_frame>parent_offset</socket_parent_frame>
+          <socket_child_frame>child_offset</socket_child_frame>
+          <frames>
+            <PhysicalOffsetFrame name="parent_offset">
+              <socket_parent>/bodyset/escafoides</socket_parent>
+              <translation>0.019 0 0</translation>
+              <orientation>0 0 0</orientation>
+            </PhysicalOffsetFrame>
+            <PhysicalOffsetFrame name="child_offset">
+              <socket_parent>/bodyset/semilunar</socket_parent>
+              <translation>0 0 0</translation>
+              <orientation>0 0 0</orientation>
+            </PhysicalOffsetFrame>
+          </frames>
+        </WeldJoint>
+        <WeldJoint name="intercarpiana_fija_piramidal">
+          <socket_parent_frame>parent_offset</socket_parent_frame>
+          <socket_child_frame>child_offset</socket_child_frame>
+          <frames>
+            <PhysicalOffsetFrame name="parent_offset">
+              <socket_parent>/bodyset/escafoides</socket_parent>
+              <translation>0.038 0 0</translation>
+              <orientation>0 0 0</orientation>
+            </PhysicalOffsetFrame>
+            <PhysicalOffsetFrame name="child_offset">
+              <socket_parent>/bodyset/piramidal</socket_parent>
+              <translation>0 0 0</translation>
+              <orientation>0 0 0</orientation>
+            </PhysicalOffsetFrame>
+          </frames>
+        </WeldJoint>
+        <WeldJoint name="intercarpiana_fija_pisiforme">
+          <socket_parent_frame>parent_offset</socket_parent_frame>
+          <socket_child_frame>child_offset</socket_child_frame>
+          <frames>
+            <PhysicalOffsetFrame name="parent_offset">
+              <socket_parent>/bodyset/escafoides</socket_parent>
+              <translation>0.05 -0.004 -0.008</translation>
+              <orientation>0 0 0</orientation>
+            </PhysicalOffsetFrame>
+            <PhysicalOffsetFrame name="child_offset">
+              <socket_parent>/bodyset/pisiforme</socket_parent>
+              <translation>0 0 0</translation>
+              <orientation>0 0 0</orientation>
+            </PhysicalOffsetFrame>
+          </frames>
+        </WeldJoint>
+        <WeldJoint name="intercarpiana_fija_trapecio">
+          <socket_parent_frame>parent_offset</socket_parent_frame>
+          <socket_child_frame>child_offset</socket_child_frame>
+          <frames>
+            <PhysicalOffsetFrame name="parent_offset">
+              <socket_parent>/bodyset/escafoides</socket_parent>
+              <translation>-0.011 0.02 0</translation>
+              <orientation>0 0 0</orientation>
+            </PhysicalOffsetFrame>
+            <PhysicalOffsetFrame name="child_offset">
+              <socket_parent>/bodyset/trapecio</socket_parent>
+              <translation>0 0 0</translation>
+              <orientation>0 0 0</orientation>
+            </PhysicalOffsetFrame>
+          </frames>
+        </WeldJoint>
+        <WeldJoint name="intercarpiana_fija_trapezoide">
+          <socket_parent_frame>parent_offset</socket_parent_frame>
+          <socket_child_frame>child_offset</socket_child_frame>
+          <frames>
+            <PhysicalOffsetFrame name="parent_offset">
+              <socket_parent>/bodyset/escafoides</socket_parent>
+              <translation>0.007 0.02 0</translation>
+              <orientation>0 0 0</orientation>
+            </PhysicalOffsetFrame>
+            <PhysicalOffsetFrame name="child_offset">
+              <socket_parent>/bodyset/trapezoide</socket_parent>
+              <translation>0 0 0</translation>
+              <orientation>0 0 0</orientation>
+            </PhysicalOffsetFrame>
+          </frames>
+        </WeldJoint>
+        <WeldJoint name="intercarpiana_fija_grande">
+          <socket_parent_frame>parent_offset</socket_parent_frame>
+          <socket_child_frame>child_offset</socket_child_frame>
+          <frames>
+            <PhysicalOffsetFrame name="parent_offset">
+              <socket_parent>/bodyset/escafoides</socket_parent>
+              <translation>0.026 0.022 0</translation>
+              <orientation>0 0 0</orientation>
+            </PhysicalOffsetFrame>
+            <PhysicalOffsetFrame name="child_offset">
+              <socket_parent>/bodyset/grande</socket_parent>
+              <translation>0 0 0</translation>
+              <orientation>0 0 0</orientation>
+            </PhysicalOffsetFrame>
+          </frames>
+        </WeldJoint>
+        <WeldJoint name="intercarpiana_fija_ganchoso">
+          <socket_parent_frame>parent_offset</socket_parent_frame>
+          <socket_child_frame>child_offset</socket_child_frame>
+          <frames>
+            <PhysicalOffsetFrame name="parent_offset">
+              <socket_parent>/bodyset/escafoides</socket_parent>
+              <translation>0.047 0.02 0</translation>
+              <orientation>0 0 0</orientation>
+            </PhysicalOffsetFrame>
+            <PhysicalOffsetFrame name="child_offset">
+              <socket_parent>/bodyset/ganchoso</socket_parent>
+              <translation>0 0 0</translation>
+              <orientation>0 0 0</orientation>
+            </PhysicalOffsetFrame>
+          </frames>
+        </WeldJoint>
+        <UniversalJoint name="cmc_pulgar">
+          <socket_parent_frame>parent_offset</socket_parent_frame>
+          <socket_child_frame>child_offset</socket_child_frame>
+          <coordinates>
+            <Coordinate name="pulgar_cmc_flexion">
+              <default_value>0</default_value>
+              <default_speed_value>0</default_speed_value>
+              <range>-0.436332312999 0.872664625997</range>
+              <clamped>true</clamped>
+              <locked>false</locked>
+              <prescribed>false</prescribed>
+              <is_free_to_satisfy_constraints>false</is_free_to_satisfy_constraints>
+            </Coordinate>
+            <Coordinate name="pulgar_cmc_abduccion">
+              <default_value>0</default_value>
+              <default_speed_value>0</default_speed_value>
+              <range>-0.349065850399 0.959931088597</range>
+              <clamped>true</clamped>
+              <locked>false</locked>
+              <prescribed>false</prescribed>
+              <is_free_to_satisfy_constraints>false</is_free_to_satisfy_constraints>
+            </Coordinate>
+          </coordinates>
+          <frames>
+            <PhysicalOffsetFrame name="parent_offset">
+              <socket_parent>/bodyset/trapecio</socket_parent>
+              <translation>-0.004 0.004 0</translation>
+              <orientation>1.57079632679 0 3.14159265359</orientation>
+            </PhysicalOffsetFrame>
+            <PhysicalOffsetFrame name="child_offset">
+              <socket_parent>/bodyset/metacarpiano_pulgar</socket_parent>
+              <translation>0.0135 -0.026 0</translation>
+              <orientation>1.57079632679 0 3.14159265359</orientation>
+            </PhysicalOffsetFrame>
+          </frames>
+        </UniversalJoint>
+        <WeldJoint name="cmc_indice_fija">
+          <socket_parent_frame>parent_offset</socket_parent_frame>
+          <socket_child_frame>child_offset</socket_child_frame>
+          <frames>
+            <PhysicalOffsetFrame name="parent_offset">
+              <socket_parent>/bodyset/trapezoide</socket_parent>
+              <translation>-0.001 0.011 0</translation>
+              <orientation>0 0 0</orientation>
+            </PhysicalOffsetFrame>
+            <PhysicalOffsetFrame name="child_offset">
+              <socket_parent>/bodyset/metacarpiano_indice</socket_parent>
+              <translation>0.004 -0.034 0</translation>
+              <orientation>0 0 0</orientation>
+            </PhysicalOffsetFrame>
+          </frames>
+        </WeldJoint>
+        <WeldJoint name="cmc_medio_fija">
+          <socket_parent_frame>parent_offset</socket_parent_frame>
+          <socket_child_frame>child_offset</socket_child_frame>
+          <frames>
+            <PhysicalOffsetFrame name="parent_offset">
+              <socket_parent>/bodyset/grande</socket_parent>
+              <translation>0 0.011 0</translation>
+              <orientation>0 0 0</orientation>
+            </PhysicalOffsetFrame>
+            <PhysicalOffsetFrame name="child_offset">
+              <socket_parent>/bodyset/metacarpiano_medio</socket_parent>
+              <translation>0.002 -0.0365 0</translation>
+              <orientation>0 0 0</orientation>
+            </PhysicalOffsetFrame>
+          </frames>
+        </WeldJoint>
+        <PinJoint name="cmc_anular">
+          <socket_parent_frame>parent_offset</socket_parent_frame>
+          <socket_child_frame>child_offset</socket_child_frame>
+          <coordinates>
+            <Coordinate name="anular_cmc_flexion">
+              <default_value>0</default_value>
+              <default_speed_value>0</default_speed_value>
+              <range>0 0.261799387799</range>
+              <clamped>true</clamped>
+              <locked>false</locked>
+              <prescribed>false</prescribed>
+              <is_free_to_satisfy_constraints>false</is_free_to_satisfy_constraints>
+            </Coordinate>
+          </coordinates>
+          <frames>
+            <PhysicalOffsetFrame name="parent_offset">
+              <socket_parent>/bodyset/ganchoso</socket_parent>
+              <translation>-0.005 0.01 0</translation>
+              <orientation>0 -1.57079632679 0</orientation>
+            </PhysicalOffsetFrame>
+            <PhysicalOffsetFrame name="child_offset">
+              <socket_parent>/bodyset/metacarpiano_anular</socket_parent>
+              <translation>-0.002 -0.035 0</translation>
+              <orientation>0 -1.57079632679 0</orientation>
+            </PhysicalOffsetFrame>
+          </frames>
+        </PinJoint>
+        <PinJoint name="cmc_menique">
+          <socket_parent_frame>parent_offset</socket_parent_frame>
+          <socket_child_frame>child_offset</socket_child_frame>
+          <coordinates>
+            <Coordinate name="menique_cmc_flexion">
+              <default_value>0</default_value>
+              <default_speed_value>0</default_speed_value>
+              <range>0 0.436332312999</range>
+              <clamped>true</clamped>
+              <locked>false</locked>
+              <prescribed>false</prescribed>
+              <is_free_to_satisfy_constraints>false</is_free_to_satisfy_constraints>
+            </Coordinate>
+          </coordinates>
+          <frames>
+            <PhysicalOffsetFrame name="parent_offset">
+              <socket_parent>/bodyset/ganchoso</socket_parent>
+              <translation>0.013 0.007 0</translation>
+              <orientation>0 -1.57079632679 0</orientation>
+            </PhysicalOffsetFrame>
+            <PhysicalOffsetFrame name="child_offset">
+              <socket_parent>/bodyset/metacarpiano_menique</socket_parent>
+              <translation>-0.003 -0.032 0</translation>
+              <orientation>0 -1.57079632679 0</orientation>
+            </PhysicalOffsetFrame>
+          </frames>
+        </PinJoint>
+        <PinJoint name="mcp_pulgar">
+          <socket_parent_frame>parent_offset</socket_parent_frame>
+          <socket_child_frame>child_offset</socket_child_frame>
+          <coordinates>
+            <Coordinate name="pulgar_mcp_flexion">
+              <default_value>0</default_value>
+              <default_speed_value>0</default_speed_value>
+              <range>-0.174532925199 1.1344640138</range>
+              <clamped>true</clamped>
+              <locked>false</locked>
+              <prescribed>false</prescribed>
+              <is_free_to_satisfy_constraints>false</is_free_to_satisfy_constraints>
+            </Coordinate>
+          </coordinates>
+          <frames>
+            <PhysicalOffsetFrame name="parent_offset">
+              <socket_parent>/bodyset/metacarpiano_pulgar</socket_parent>
+              <translation>-0.0135 0.026 0</translation>
+              <orientation>0 -1.57079632679 0</orientation>
+            </PhysicalOffsetFrame>
+            <PhysicalOffsetFrame name="child_offset">
+              <socket_parent>/bodyset/falange_proximal_pulgar</socket_parent>
+              <translation>0.0055 -0.016 0</translation>
+              <orientation>0 -1.57079632679 0</orientation>
+            </PhysicalOffsetFrame>
+          </frames>
+        </PinJoint>
+        <PinJoint name="ip_pulgar">
+          <socket_parent_frame>parent_offset</socket_parent_frame>
+          <socket_child_frame>child_offset</socket_child_frame>
+          <coordinates>
+            <Coordinate name="pulgar_ip_flexion">
+              <default_value>0</default_value>
+              <default_speed_value>0</default_speed_value>
+              <range>-0.174532925199 1.3962634016</range>
+              <clamped>true</clamped>
+              <locked>false</locked>
+              <prescribed>false</prescribed>
+              <is_free_to_satisfy_constraints>false</is_free_to_satisfy_constraints>
+            </Coordinate>
+          </coordinates>
+          <frames>
+            <PhysicalOffsetFrame name="parent_offset">
+              <socket_parent>/bodyset/falange_proximal_pulgar</socket_parent>
+              <translation>-0.0055 0.016 0</translation>
+              <orientation>0 -1.57079632679 0</orientation>
+            </PhysicalOffsetFrame>
+            <PhysicalOffsetFrame name="child_offset">
+              <socket_parent>/bodyset/falange_distal_pulgar</socket_parent>
+              <translation>0.0035 -0.0115 0</translation>
+              <orientation>0 -1.57079632679 0</orientation>
+            </PhysicalOffsetFrame>
+          </frames>
+        </PinJoint>
+        <UniversalJoint name="mcp_indice">
+          <socket_parent_frame>parent_offset</socket_parent_frame>
+          <socket_child_frame>child_offset</socket_child_frame>
+          <coordinates>
+            <Coordinate name="indice_mcp_flexion">
+              <default_value>0</default_value>
+              <default_speed_value>0</default_speed_value>
+              <range>-0.261799387799 1.57079632679</range>
+              <clamped>true</clamped>
+              <locked>false</locked>
+              <prescribed>false</prescribed>
+              <is_free_to_satisfy_constraints>false</is_free_to_satisfy_constraints>
+            </Coordinate>
+            <Coordinate name="indice_mcp_abduccion">
+              <default_value>0</default_value>
+              <default_speed_value>0</default_speed_value>
+              <range>-0.349065850399 0.349065850399</range>
+              <clamped>true</clamped>
+              <locked>false</locked>
+              <prescribed>false</prescribed>
+              <is_free_to_satisfy_constraints>false</is_free_to_satisfy_constraints>
+            </Coordinate>
+          </coordinates>
+          <frames>
+            <PhysicalOffsetFrame name="parent_offset">
+              <socket_parent>/bodyset/metacarpiano_indice</socket_parent>
+              <translation>-0.004 0.034 0</translation>
+              <orientation>1.57079632679 0 3.14159265359</orientation>
+            </PhysicalOffsetFrame>
+            <PhysicalOffsetFrame name="child_offset">
+              <socket_parent>/bodyset/falange_proximal_indice</socket_parent>
+              <translation>0.0015 -0.0205 0</translation>
+              <orientation>1.57079632679 0 3.14159265359</orientation>
+            </PhysicalOffsetFrame>
+          </frames>
+        </UniversalJoint>
+        <PinJoint name="pip_indice">
+          <socket_parent_frame>parent_offset</socket_parent_frame>
+          <socket_child_frame>child_offset</socket_child_frame>
+          <coordinates>
+            <Coordinate name="indice_pip_flexion">
+              <default_value>0</default_value>
+              <default_speed_value>0</default_speed_value>
+              <range>0 1.83259571459</range>
+              <clamped>true</clamped>
+              <locked>false</locked>
+              <prescribed>false</prescribed>
+              <is_free_to_satisfy_constraints>false</is_free_to_satisfy_constraints>
+            </Coordinate>
+          </coordinates>
+          <frames>
+            <PhysicalOffsetFrame name="parent_offset">
+              <socket_parent>/bodyset/falange_proximal_indice</socket_parent>
+              <translation>-0.0015 0.0205 0</translation>
+              <orientation>0 -1.57079632679 0</orientation>
+            </PhysicalOffsetFrame>
+            <PhysicalOffsetFrame name="child_offset">
+              <socket_parent>/bodyset/falange_media_indice</socket_parent>
+              <translation>0.001 -0.013 0</translation>
+              <orientation>0 -1.57079632679 0</orientation>
+            </PhysicalOffsetFrame>
+          </frames>
+        </PinJoint>
+        <PinJoint name="dip_indice">
+          <socket_parent_frame>parent_offset</socket_parent_frame>
+          <socket_child_frame>child_offset</socket_child_frame>
+          <coordinates>
+            <Coordinate name="indice_dip_flexion">
+              <default_value>0</default_value>
+              <default_speed_value>0</default_speed_value>
+              <range>0 1.3962634016</range>
+              <clamped>true</clamped>
+              <locked>false</locked>
+              <prescribed>false</prescribed>
+              <is_free_to_satisfy_constraints>false</is_free_to_satisfy_constraints>
+            </Coordinate>
+          </coordinates>
+          <frames>
+            <PhysicalOffsetFrame name="parent_offset">
+              <socket_parent>/bodyset/falange_media_indice</socket_parent>
+              <translation>-0.001 0.013 0</translation>
+              <orientation>0 -1.57079632679 0</orientation>
+            </PhysicalOffsetFrame>
+            <PhysicalOffsetFrame name="child_offset">
+              <socket_parent>/bodyset/falange_distal_indice</socket_parent>
+              <translation>0.0005 -0.0095 0</translation>
+              <orientation>0 -1.57079632679 0</orientation>
+            </PhysicalOffsetFrame>
+          </frames>
+        </PinJoint>
+        <UniversalJoint name="mcp_medio">
+          <socket_parent_frame>parent_offset</socket_parent_frame>
+          <socket_child_frame>child_offset</socket_child_frame>
+          <coordinates>
+            <Coordinate name="medio_mcp_flexion">
+              <default_value>0</default_value>
+              <default_speed_value>0</default_speed_value>
+              <range>-0.261799387799 1.57079632679</range>
+              <clamped>true</clamped>
+              <locked>false</locked>
+              <prescribed>false</prescribed>
+              <is_free_to_satisfy_constraints>false</is_free_to_satisfy_constraints>
+            </Coordinate>
+            <Coordinate name="medio_mcp_abduccion">
+              <default_value>0</default_value>
+              <default_speed_value>0</default_speed_value>
+              <range>-0.349065850399 0.349065850399</range>
+              <clamped>true</clamped>
+              <locked>false</locked>
+              <prescribed>false</prescribed>
+              <is_free_to_satisfy_constraints>false</is_free_to_satisfy_constraints>
+            </Coordinate>
+          </coordinates>
+          <frames>
+            <PhysicalOffsetFrame name="parent_offset">
+              <socket_parent>/bodyset/metacarpiano_medio</socket_parent>
+              <translation>-0.002 0.0365 0</translation>
+              <orientation>1.57079632679 0 3.14159265359</orientation>
+            </PhysicalOffsetFrame>
+            <PhysicalOffsetFrame name="child_offset">
+              <socket_parent>/bodyset/falange_proximal_medio</socket_parent>
+              <translation>0 -0.022 0</translation>
+              <orientation>1.57079632679 0 3.14159265359</orientation>
+            </PhysicalOffsetFrame>
+          </frames>
+        </UniversalJoint>
+        <PinJoint name="pip_medio">
+          <socket_parent_frame>parent_offset</socket_parent_frame>
+          <socket_child_frame>child_offset</socket_child_frame>
+          <coordinates>
+            <Coordinate name="medio_pip_flexion">
+              <default_value>0</default_value>
+              <default_speed_value>0</default_speed_value>
+              <range>0 1.83259571459</range>
+              <clamped>true</clamped>
+              <locked>false</locked>
+              <prescribed>false</prescribed>
+              <is_free_to_satisfy_constraints>false</is_free_to_satisfy_constraints>
+            </Coordinate>
+          </coordinates>
+          <frames>
+            <PhysicalOffsetFrame name="parent_offset">
+              <socket_parent>/bodyset/falange_proximal_medio</socket_parent>
+              <translation>0 0.022 0</translation>
+              <orientation>0 -1.57079632679 0</orientation>
+            </PhysicalOffsetFrame>
+            <PhysicalOffsetFrame name="child_offset">
+              <socket_parent>/bodyset/falange_media_medio</socket_parent>
+              <translation>0 -0.014 0</translation>
+              <orientation>0 -1.57079632679 0</orientation>
+            </PhysicalOffsetFrame>
+          </frames>
+        </PinJoint>
+        <PinJoint name="dip_medio">
+          <socket_parent_frame>parent_offset</socket_parent_frame>
+          <socket_child_frame>child_offset</socket_child_frame>
+          <coordinates>
+            <Coordinate name="medio_dip_flexion">
+              <default_value>0</default_value>
+              <default_speed_value>0</default_speed_value>
+              <range>0 1.3962634016</range>
+              <clamped>true</clamped>
+              <locked>false</locked>
+              <prescribed>false</prescribed>
+              <is_free_to_satisfy_constraints>false</is_free_to_satisfy_constraints>
+            </Coordinate>
+          </coordinates>
+          <frames>
+            <PhysicalOffsetFrame name="parent_offset">
+              <socket_parent>/bodyset/falange_media_medio</socket_parent>
+              <translation>0 0.014 0</translation>
+              <orientation>0 -1.57079632679 0</orientation>
+            </PhysicalOffsetFrame>
+            <PhysicalOffsetFrame name="child_offset">
+              <socket_parent>/bodyset/falange_distal_medio</socket_parent>
+              <translation>0 -0.01 0</translation>
+              <orientation>0 -1.57079632679 0</orientation>
+            </PhysicalOffsetFrame>
+          </frames>
+        </PinJoint>
+        <UniversalJoint name="mcp_anular">
+          <socket_parent_frame>parent_offset</socket_parent_frame>
+          <socket_child_frame>child_offset</socket_child_frame>
+          <coordinates>
+            <Coordinate name="anular_mcp_flexion">
+              <default_value>0</default_value>
+              <default_speed_value>0</default_speed_value>
+              <range>-0.261799387799 1.57079632679</range>
+              <clamped>true</clamped>
+              <locked>false</locked>
+              <prescribed>false</prescribed>
+              <is_free_to_satisfy_constraints>false</is_free_to_satisfy_constraints>
+            </Coordinate>
+            <Coordinate name="anular_mcp_abduccion">
+              <default_value>0</default_value>
+              <default_speed_value>0</default_speed_value>
+              <range>-0.349065850399 0.349065850399</range>
+              <clamped>true</clamped>
+              <locked>false</locked>
+              <prescribed>false</prescribed>
+              <is_free_to_satisfy_constraints>false</is_free_to_satisfy_constraints>
+            </Coordinate>
+          </coordinates>
+          <frames>
+            <PhysicalOffsetFrame name="parent_offset">
+              <socket_parent>/bodyset/metacarpiano_anular</socket_parent>
+              <translation>0.002 0.035 0</translation>
+              <orientation>1.57079632679 0 3.14159265359</orientation>
+            </PhysicalOffsetFrame>
+            <PhysicalOffsetFrame name="child_offset">
+              <socket_parent>/bodyset/falange_proximal_anular</socket_parent>
+              <translation>-0.001 -0.0205 0</translation>
+              <orientation>1.57079632679 0 3.14159265359</orientation>
+            </PhysicalOffsetFrame>
+          </frames>
+        </UniversalJoint>
+        <PinJoint name="pip_anular">
+          <socket_parent_frame>parent_offset</socket_parent_frame>
+          <socket_child_frame>child_offset</socket_child_frame>
+          <coordinates>
+            <Coordinate name="anular_pip_flexion">
+              <default_value>0</default_value>
+              <default_speed_value>0</default_speed_value>
+              <range>0 1.83259571459</range>
+              <clamped>true</clamped>
+              <locked>false</locked>
+              <prescribed>false</prescribed>
+              <is_free_to_satisfy_constraints>false</is_free_to_satisfy_constraints>
+            </Coordinate>
+          </coordinates>
+          <frames>
+            <PhysicalOffsetFrame name="parent_offset">
+              <socket_parent>/bodyset/falange_proximal_anular</socket_parent>
+              <translation>0.001 0.0205 0</translation>
+              <orientation>0 -1.57079632679 0</orientation>
+            </PhysicalOffsetFrame>
+            <PhysicalOffsetFrame name="child_offset">
+              <socket_parent>/bodyset/falange_media_anular</socket_parent>
+              <translation>-0.001 -0.0125 0</translation>
+              <orientation>0 -1.57079632679 0</orientation>
+            </PhysicalOffsetFrame>
+          </frames>
+        </PinJoint>
+        <PinJoint name="dip_anular">
+          <socket_parent_frame>parent_offset</socket_parent_frame>
+          <socket_child_frame>child_offset</socket_child_frame>
+          <coordinates>
+            <Coordinate name="anular_dip_flexion">
+              <default_value>0</default_value>
+              <default_speed_value>0</default_speed_value>
+              <range>0 1.3962634016</range>
+              <clamped>true</clamped>
+              <locked>false</locked>
+              <prescribed>false</prescribed>
+              <is_free_to_satisfy_constraints>false</is_free_to_satisfy_constraints>
+            </Coordinate>
+          </coordinates>
+          <frames>
+            <PhysicalOffsetFrame name="parent_offset">
+              <socket_parent>/bodyset/falange_media_anular</socket_parent>
+              <translation>0.001 0.0125 0</translation>
+              <orientation>0 -1.57079632679 0</orientation>
+            </PhysicalOffsetFrame>
+            <PhysicalOffsetFrame name="child_offset">
+              <socket_parent>/bodyset/falange_distal_anular</socket_parent>
+              <translation>-0.0005 -0.0095 0</translation>
+              <orientation>0 -1.57079632679 0</orientation>
+            </PhysicalOffsetFrame>
+          </frames>
+        </PinJoint>
+        <UniversalJoint name="mcp_menique">
+          <socket_parent_frame>parent_offset</socket_parent_frame>
+          <socket_child_frame>child_offset</socket_child_frame>
+          <coordinates>
+            <Coordinate name="menique_mcp_flexion">
+              <default_value>0</default_value>
+              <default_speed_value>0</default_speed_value>
+              <range>-0.261799387799 1.57079632679</range>
+              <clamped>true</clamped>
+              <locked>false</locked>
+              <prescribed>false</prescribed>
+              <is_free_to_satisfy_constraints>false</is_free_to_satisfy_constraints>
+            </Coordinate>
+            <Coordinate name="menique_mcp_abduccion">
+              <default_value>0</default_value>
+              <default_speed_value>0</default_speed_value>
+              <range>-0.349065850399 0.349065850399</range>
+              <clamped>true</clamped>
+              <locked>false</locked>
+              <prescribed>false</prescribed>
+              <is_free_to_satisfy_constraints>false</is_free_to_satisfy_constraints>
+            </Coordinate>
+          </coordinates>
+          <frames>
+            <PhysicalOffsetFrame name="parent_offset">
+              <socket_parent>/bodyset/metacarpiano_menique</socket_parent>
+              <translation>0.003 0.032 0</translation>
+              <orientation>1.57079632679 0 3.14159265359</orientation>
+            </PhysicalOffsetFrame>
+            <PhysicalOffsetFrame name="child_offset">
+              <socket_parent>/bodyset/falange_proximal_menique</socket_parent>
+              <translation>-0.0015 -0.0175 0</translation>
+              <orientation>1.57079632679 0 3.14159265359</orientation>
+            </PhysicalOffsetFrame>
+          </frames>
+        </UniversalJoint>
+        <PinJoint name="pip_menique">
+          <socket_parent_frame>parent_offset</socket_parent_frame>
+          <socket_child_frame>child_offset</socket_child_frame>
+          <coordinates>
+            <Coordinate name="menique_pip_flexion">
+              <default_value>0</default_value>
+              <default_speed_value>0</default_speed_value>
+              <range>0 1.83259571459</range>
+              <clamped>true</clamped>
+              <locked>false</locked>
+              <prescribed>false</prescribed>
+              <is_free_to_satisfy_constraints>false</is_free_to_satisfy_constraints>
+            </Coordinate>
+          </coordinates>
+          <frames>
+            <PhysicalOffsetFrame name="parent_offset">
+              <socket_parent>/bodyset/falange_proximal_menique</socket_parent>
+              <translation>0.0015 0.0175 0</translation>
+              <orientation>0 -1.57079632679 0</orientation>
+            </PhysicalOffsetFrame>
+            <PhysicalOffsetFrame name="child_offset">
+              <socket_parent>/bodyset/falange_media_menique</socket_parent>
+              <translation>-0.001 -0.0105 0</translation>
+              <orientation>0 -1.57079632679 0</orientation>
+            </PhysicalOffsetFrame>
+          </frames>
+        </PinJoint>
+        <PinJoint name="dip_menique">
+          <socket_parent_frame>parent_offset</socket_parent_frame>
+          <socket_child_frame>child_offset</socket_child_frame>
+          <coordinates>
+            <Coordinate name="menique_dip_flexion">
+              <default_value>0</default_value>
+              <default_speed_value>0</default_speed_value>
+              <range>0 1.3962634016</range>
+              <clamped>true</clamped>
+              <locked>false</locked>
+              <prescribed>false</prescribed>
+              <is_free_to_satisfy_constraints>false</is_free_to_satisfy_constraints>
+            </Coordinate>
+          </coordinates>
+          <frames>
+            <PhysicalOffsetFrame name="parent_offset">
+              <socket_parent>/bodyset/falange_media_menique</socket_parent>
+              <translation>0.001 0.0105 0</translation>
+              <orientation>0 -1.57079632679 0</orientation>
+            </PhysicalOffsetFrame>
+            <PhysicalOffsetFrame name="child_offset">
+              <socket_parent>/bodyset/falange_distal_menique</socket_parent>
+              <translation>-0.0005 -0.008 0</translation>
+              <orientation>0 -1.57079632679 0</orientation>
+            </PhysicalOffsetFrame>
+          </frames>
+        </PinJoint>
+      </objects>
+      <groups/>
+    </JointSet>
+  <MarkerSet name="markerset"><objects><Marker name="muneca_centro"><socket_parent_frame>/bodyset/escafoides</socket_parent_frame><location>0.015 -0.014 0</location><fixed>true</fixed></Marker><Marker name="palma_centro"><socket_parent_frame>/bodyset/metacarpiano_medio</socket_parent_frame><location>0.002 0.0025 0</location><fixed>true</fixed></Marker><Marker name="mcp_pulgar"><socket_parent_frame>/bodyset/falange_proximal_pulgar</socket_parent_frame><location>0.0055 -0.016 0</location><fixed>true</fixed></Marker><Marker name="ip_pulgar"><socket_parent_frame>/bodyset/falange_distal_pulgar</socket_parent_frame><location>0.0035 -0.0115 0</location><fixed>true</fixed></Marker><Marker name="punta_pulgar"><socket_parent_frame>/bodyset/falange_distal_pulgar</socket_parent_frame><location>-0.0035 0.0115 0</location><fixed>true</fixed></Marker><Marker name="mcp_indice"><socket_parent_frame>/bodyset/falange_proximal_indice</socket_parent_frame><location>0.0015 -0.0205 0</location><fixed>true</fixed></Marker><Marker name="pip_indice"><socket_parent_frame>/bodyset/falange_media_indice</socket_parent_frame><location>0.001 -0.013 0</location><fixed>true</fixed></Marker><Marker name="dip_indice"><socket_parent_frame>/bodyset/falange_distal_indice</socket_parent_frame><location>0.0005 -0.0095 0</location><fixed>true</fixed></Marker><Marker name="punta_indice"><socket_parent_frame>/bodyset/falange_distal_indice</socket_parent_frame><location>-0.0005 0.0095 0</location><fixed>true</fixed></Marker><Marker name="mcp_medio"><socket_parent_frame>/bodyset/falange_proximal_medio</socket_parent_frame><location>0 -0.022 0</location><fixed>true</fixed></Marker><Marker name="pip_medio"><socket_parent_frame>/bodyset/falange_media_medio</socket_parent_frame><location>0 -0.014 0</location><fixed>true</fixed></Marker><Marker name="dip_medio"><socket_parent_frame>/bodyset/falange_distal_medio</socket_parent_frame><location>0 -0.01 0</location><fixed>true</fixed></Marker><Marker name="punta_medio"><socket_parent_frame>/bodyset/falange_distal_medio</socket_parent_frame><location>0 0.01 0</location><fixed>true</fixed></Marker><Marker name="mcp_anular"><socket_parent_frame>/bodyset/falange_proximal_anular</socket_parent_frame><location>-0.001 -0.0205 0</location><fixed>true</fixed></Marker><Marker name="pip_anular"><socket_parent_frame>/bodyset/falange_media_anular</socket_parent_frame><location>-0.001 -0.0125 0</location><fixed>true</fixed></Marker><Marker name="dip_anular"><socket_parent_frame>/bodyset/falange_distal_anular</socket_parent_frame><location>-0.0005 -0.0095 0</location><fixed>true</fixed></Marker><Marker name="punta_anular"><socket_parent_frame>/bodyset/falange_distal_anular</socket_parent_frame><location>0.0005 0.0095 0</location><fixed>true</fixed></Marker><Marker name="mcp_menique"><socket_parent_frame>/bodyset/falange_proximal_menique</socket_parent_frame><location>-0.0015 -0.0175 0</location><fixed>true</fixed></Marker><Marker name="pip_menique"><socket_parent_frame>/bodyset/falange_media_menique</socket_parent_frame><location>-0.001 -0.0105 0</location><fixed>true</fixed></Marker><Marker name="dip_menique"><socket_parent_frame>/bodyset/falange_distal_menique</socket_parent_frame><location>-0.0005 -0.008 0</location><fixed>true</fixed></Marker><Marker name="punta_menique"><socket_parent_frame>/bodyset/falange_distal_menique</socket_parent_frame><location>0.0005 0.008 0</location><fixed>true</fixed></Marker></objects><groups/></MarkerSet></Model>
+</OpenSimDocument>

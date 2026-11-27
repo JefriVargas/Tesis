@@ -1,0 +1,140 @@
+{
+  "modelo": {
+    "BodySet": 29,
+    "JointSet": 29,
+    "ForceSet": 37,
+    "MarkerSet": 21,
+    "coordenadas": 24
+  },
+  "ejercicios": [
+    {
+      "ejercicio": "cierre_apertura_mano",
+      "muestras": 501,
+      "duracion_s": 5.0,
+      "dt_min_s": 0.009999999999999787,
+      "dt_max_s": 0.010000000000000675,
+      "coordenadas_activas": 18,
+      "error_angulos_mot_max_grados": 0.0,
+      "error_ROM_max_grados": 0.0,
+      "error_velocidad_angular_max": 1.4210854715202004e-14,
+      "error_aceleracion_angular_max": 5.684341886080802e-14,
+      "valores_no_finitos_q_xyz": 0,
+      "limites_articulares_excedidos": [],
+      "longitud_muscular_min_m": 0.0416602751417318,
+      "longitud_muscular_max_m": 0.3442710699137622,
+      "residuos_max_metrica": {
+        "velocidad_media_m_s": 1.1586441933115632e-15,
+        "velocidad_max_m_s": 1.021405182655144e-14,
+        "longitud_real_m": 3.426529308435391e-15,
+        "longitud_directa_m": 1.1102230246251565e-16,
+        "eficiencia_trayectoria": 6.661338147750939e-16,
+        "J_SG": 5486.044213969493,
+        "J_sin_filtro": 6.405753083527088e-08
+      },
+      "nan_mismatch": 0,
+      "RMSE_disponible": 0
+    },
+    {
+      "ejercicio": "posicion_mesa",
+      "muestras": 501,
+      "duracion_s": 5.0,
+      "dt_min_s": 0.009999999999999787,
+      "dt_max_s": 0.010000000000000675,
+      "coordenadas_activas": 4,
+      "error_angulos_mot_max_grados": 0.0,
+      "error_ROM_max_grados": 0.0,
+      "error_velocidad_angular_max": 7.105427357601002e-15,
+      "error_aceleracion_angular_max": 2.842170943040401e-14,
+      "valores_no_finitos_q_xyz": 0,
+      "limites_articulares_excedidos": [],
+      "longitud_muscular_min_m": 0.0447950475361688,
+      "longitud_muscular_max_m": 0.3430653857272692,
+      "residuos_max_metrica": {
+        "velocidad_media_m_s": 1.795990713654223e-15,
+        "velocidad_max_m_s": 8.626406646517852e-15,
+        "longitud_real_m": 4.982413519611049e-15,
+        "longitud_directa_m": 1.0408340855860843e-16,
+        "eficiencia_trayectoria": 8.881784197001252e-16,
+        "J_SG": 4391.387837848539,
+        "J_sin_filtro": 2.505839802324772e-08
+      },
+      "nan_mismatch": 0,
+      "RMSE_disponible": 0
+    },
+    {
+      "ejercicio": "puno_gancho",
+      "muestras": 501,
+      "duracion_s": 5.0,
+      "dt_min_s": 0.009999999999999787,
+      "dt_max_s": 0.010000000000000675,
+      "coordenadas_activas": 8,
+      "error_angulos_mot_max_grados": 0.0,
+      "error_ROM_max_grados": 0.0,
+      "error_velocidad_angular_max": 1.4210854715202004e-14,
+      "error_aceleracion_angular_max": 5.684341886080802e-14,
+      "valores_no_finitos_q_xyz": 0,
+      "limites_articulares_excedidos": [],
+      "longitud_muscular_min_m": 0.0451032060944673,
+      "longitud_muscular_max_m": 0.341786856143578,
+      "residuos_max_metrica": {
+        "velocidad_media_m_s": 4.4462477351572575e-15,
+        "velocidad_max_m_s": 8.511307655038446e-15,
+        "longitud_real_m": 1.4456615616892118e-14,
+        "longitud_directa_m": 9.71445146547012e-17,
+        "eficiencia_trayectoria": 1.5543122344752192e-15,
+        "J_SG": 4414.964692312875,
+        "J_sin_filtro": 7.692142389714718e-08
+      },
+      "nan_mismatch": 0,
+      "RMSE_disponible": 0
+    },
+    {
+      "ejercicio": "puno_recto",
+      "muestras": 501,
+      "duracion_s": 5.0,
+      "dt_min_s": 0.009999999999999787,
+      "dt_max_s": 0.010000000000000675,
+      "coordenadas_activas": 8,
+      "error_angulos_mot_max_grados": 0.0,
+      "error_ROM_max_grados": 0.0,
+      "error_velocidad_angular_max": 7.105427357601002e-15,
+      "error_aceleracion_angular_max": 2.842170943040401e-14,
+      "valores_no_finitos_q_xyz": 0,
+      "limites_articulares_excedidos": [],
+      "longitud_muscular_min_m": 0.0448908335479892,
+      "longitud_muscular_max_m": 0.3438281982177333,
+      "residuos_max_metrica": {
+        "velocidad_media_m_s": 1.9133107016903315e-15,
+        "velocidad_max_m_s": 8.595414508613157e-15,
+        "longitud_real_m": 5.6169986264528426e-15,
+        "longitud_directa_m": 9.71445146547012e-17,
+        "eficiencia_trayectoria": 6.661338147750939e-16,
+        "J_SG": 4437.631892223784,
+        "J_sin_filtro": 5.384208634495735e-08
+      },
+      "nan_mismatch": 0,
+      "RMSE_disponible": 0
+    }
+  ],
+  "total_muestras": 2004,
+  "filas_ROM": 96,
+  "filas_marcador_fase": 252,
+  "filas_yema_fase": 60,
+  "J_yemas_validos": 51,
+  "eficiencias_yemas_validas": 34,
+  "RMSE_validos_todos": 0,
+  "hashes": {
+    "mano_rehabilitacion.osim": "e6dec2ed949f53ff92d07dbd447f7e989077c51388236565eaa0a372403deae4",
+    "mano_rehabilitacion_cinematica.osim": "d141ef6d2915358424e75a28f9e96bba315485da7e1d1b6dc0b4d647406680d8",
+    "ejercicios_fase3\\cierre_apertura_mano.mot": "5c04f176cef12ddf3a83d20896f96800a5c373e7829f4516b591500954123557",
+    "ejercicios_fase3\\posicion_mesa.mot": "e5ff6664f1bc9140cb3f2f05b346a71e3e026b4fd51bc0c08bd3a566a5cd724a",
+    "ejercicios_fase3\\puno_gancho.mot": "a443eb394ab0712197bf19549847157324e6c5da9aa117ef9eabaa2ac29f2a9c",
+    "ejercicios_fase3\\puno_recto.mot": "463ce5b8089b43c32452ac906dd94358c9a924bd879fffe29c0c8d2512fbb5d8"
+  },
+  "entorno_auditoria": {
+    "numpy": "2.2.6",
+    "pandas": "2.3.3",
+    "scipy": "1.18.0"
+  },
+  "alcance": "Recalculo independiente de las tablas archivadas. No se reejecuto OpenSim ni se validaron pacientes."
+}

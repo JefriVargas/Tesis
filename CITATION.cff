@@ -1,0 +1,11 @@
+cff-version: 1.2.0
+message: "Cite este paquete con la revisión exacta que haya utilizado."
+title: "Datos sintéticos y código de reproducción de Tesis I sobre adaptación de ejercicios de mano"
+type: software
+version: "1.0.0"
+authors:
+  - family-names: "Vargas Fernández"
+    given-names: "Jefri"
+  - family-names: "Chumbe Ñahui"
+    given-names: "Herbert"
+repository-code: "https://github.com/JefriVargas/Tesis"

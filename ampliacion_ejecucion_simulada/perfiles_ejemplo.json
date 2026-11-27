@@ -1,0 +1,13 @@
+{
+  "schema_version": 1,
+  "perfiles": {
+    "control_sintetico": {"capacidad_grados": {}},
+    "menique_limitado_sintetico": {
+      "capacidad_grados": {
+        "menique_mcp_flexion": 32,
+        "menique_pip_flexion": 40,
+        "menique_dip_flexion": 24
+      }
+    }
+  }
+}

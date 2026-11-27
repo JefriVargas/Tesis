@@ -1,0 +1,327 @@
+{
+  "schema_version": 1,
+  "tipo": "objetivo_cinematico_sintetico",
+  "ejercicio": "cierre_apertura_mano",
+  "uso_clinico": false,
+  "ejecucion_paciente": null,
+  "advertencia": "40/60/80% son niveles preliminares del rango nominal sintético, no prescripciones clínicas ni capacidad de un paciente.",
+  "formula": "q_obj_j(t)=q_nom_j(0)+alpha_j*(q_nom_j(t_nom(t))-q_nom_j(0)); inactivas conservadas",
+  "interpolacion": "lineal entre muestras nominales; deformación temporal por fases",
+  "factor_global": 0.8,
+  "factores_activos": {
+    "pulgar_cmc_flexion": 0.8,
+    "pulgar_cmc_abduccion": 0.8,
+    "anular_cmc_flexion": 0.8,
+    "menique_cmc_flexion": 0.8,
+    "pulgar_mcp_flexion": 0.8,
+    "pulgar_ip_flexion": 0.8,
+    "indice_mcp_flexion": 0.8,
+    "indice_pip_flexion": 0.8,
+    "indice_dip_flexion": 0.8,
+    "medio_mcp_flexion": 0.8,
+    "medio_pip_flexion": 0.8,
+    "medio_dip_flexion": 0.8,
+    "anular_mcp_flexion": 0.8,
+    "anular_pip_flexion": 0.8,
+    "anular_dip_flexion": 0.8,
+    "menique_mcp_flexion": 0.8,
+    "menique_pip_flexion": 0.8,
+    "menique_dip_flexion": 0.8
+  },
+  "duracion_s": 5.0,
+  "frecuencia_solicitada_hz": 100.0,
+  "frecuencia_efectiva_hz": 100.0,
+  "muestras": 501,
+  "unidad_articular": "grados",
+  "unidad_tiempo": "segundos",
+  "fases": [
+    {
+      "nombre": "reposo_inicial",
+      "inicio_s": 0.0,
+      "fin_s": 0.5
+    },
+    {
+      "nombre": "ida",
+      "inicio_s": 0.5,
+      "fin_s": 2.0
+    },
+    {
+      "nombre": "mantenimiento",
+      "inicio_s": 2.0,
+      "fin_s": 2.7
+    },
+    {
+      "nombre": "retorno",
+      "inicio_s": 2.7,
+      "fin_s": 4.5
+    },
+    {
+      "nombre": "reposo_final",
+      "inicio_s": 4.5,
+      "fin_s": 5.0
+    }
+  ],
+  "fuente_fases_s": [
+    0.0,
+    0.5,
+    2.0,
+    2.7,
+    4.5,
+    5.0
+  ],
+  "fuente_nominal": {
+    "ruta": "ejercicios_fase3/cierre_apertura_mano.mot",
+    "sha256": "5c04f176cef12ddf3a83d20896f96800a5c373e7829f4516b591500954123557"
+  },
+  "modelo": {
+    "ruta": "mano_rehabilitacion.osim",
+    "sha256": "e6dec2ed949f53ff92d07dbd447f7e989077c51388236565eaa0a372403deae4"
+  },
+  "generador_sha256": "7da3a9f332922f4063597a49d546afd7cd00e01cddb020e0c68e84c5874a9607",
+  "origen_limites_fases": "scripts/generar_fase2_fase3.py:profile y scripts/generar_ejercicios_adicionales.py:smoothstep",
+  "limites_verificados": true,
+  "articulaciones": {
+    "muneca_flexion_extension": {
+      "activa": false,
+      "base_grados": 0.0,
+      "rom_nominal_grados": 0.0,
+      "rom_exportado_grados": 0.0,
+      "limites_modelo_grados": [
+        -70.00000000022743,
+        75.00000000024367
+      ]
+    },
+    "muneca_desviacion": {
+      "activa": false,
+      "base_grados": 0.0,
+      "rom_nominal_grados": 0.0,
+      "rom_exportado_grados": 0.0,
+      "limites_modelo_grados": [
+        -20.000000000007685,
+        29.99999999998288
+      ]
+    },
+    "pulgar_cmc_flexion": {
+      "activa": true,
+      "base_grados": 0.0,
+      "rom_nominal_grados": 26.0,
+      "rom_exportado_grados": 20.8,
+      "limites_modelo_grados": [
+        -25.000000000023928,
+        49.999999999990564
+      ]
+    },
+    "pulgar_cmc_abduccion": {
+      "activa": true,
+      "base_grados": 0.0,
+      "rom_nominal_grados": 20.0,
+      "rom_exportado_grados": 16.0,
+      "limites_modelo_grados": [
+        -20.000000000007685,
+        55.00000000000681
+      ]
+    },
+    "anular_cmc_flexion": {
+      "activa": true,
+      "base_grados": 0.0,
+      "rom_nominal_grados": 8.0,
+      "rom_exportado_grados": 6.4,
+      "limites_modelo_grados": [
+        0.0,
+        14.99999999999144
+      ]
+    },
+    "menique_cmc_flexion": {
+      "activa": true,
+      "base_grados": 0.0,
+      "rom_nominal_grados": 12.0,
+      "rom_exportado_grados": 9.600000000000001,
+      "limites_modelo_grados": [
+        0.0,
+        25.000000000023928
+      ]
+    },
+    "pulgar_mcp_flexion": {
+      "activa": true,
+      "base_grados": 0.0,
+      "rom_nominal_grados": 48.0,
+      "rom_exportado_grados": 38.400000000000006,
+      "limites_modelo_grados": [
+        -9.999999999975193,
+        65.00000000021117
+      ]
+    },
+    "pulgar_ip_flexion": {
+      "activa": true,
+      "base_grados": 0.0,
+      "rom_nominal_grados": 58.0,
+      "rom_exportado_grados": 46.400000000000006,
+      "limites_modelo_grados": [
+        -9.999999999975193,
+        80.00000000025992
+      ]
+    },
+    "indice_mcp_flexion": {
+      "activa": true,
+      "base_grados": 0.0,
+      "rom_nominal_grados": 65.0,
+      "rom_exportado_grados": 52.0,
+      "limites_modelo_grados": [
+        -14.99999999999144,
+        89.99999999971945
+      ]
+    },
+    "indice_mcp_abduccion": {
+      "activa": false,
+      "base_grados": 0.0,
+      "rom_nominal_grados": 0.0,
+      "rom_exportado_grados": 0.0,
+      "limites_modelo_grados": [
+        -20.000000000007685,
+        20.000000000007685
+      ]
+    },
+    "indice_pip_flexion": {
+      "activa": true,
+      "base_grados": 0.0,
+      "rom_nominal_grados": 83.0,
+      "rom_exportado_grados": 66.4,
+      "limites_modelo_grados": [
+        0.0,
+        104.99999999976818
+      ]
+    },
+    "indice_dip_flexion": {
+      "activa": true,
+      "base_grados": 0.0,
+      "rom_nominal_grados": 52.0,
+      "rom_exportado_grados": 41.6,
+      "limites_modelo_grados": [
+        0.0,
+        80.00000000025992
+      ]
+    },
+    "medio_mcp_flexion": {
+      "activa": true,
+      "base_grados": 0.0,
+      "rom_nominal_grados": 70.0,
+      "rom_exportado_grados": 56.0,
+      "limites_modelo_grados": [
+        -14.99999999999144,
+        89.99999999971945
+      ]
+    },
+    "medio_mcp_abduccion": {
+      "activa": false,
+      "base_grados": 0.0,
+      "rom_nominal_grados": 0.0,
+      "rom_exportado_grados": 0.0,
+      "limites_modelo_grados": [
+        -20.000000000007685,
+        20.000000000007685
+      ]
+    },
+    "medio_pip_flexion": {
+      "activa": true,
+      "base_grados": 0.0,
+      "rom_nominal_grados": 91.0,
+      "rom_exportado_grados": 72.8,
+      "limites_modelo_grados": [
+        0.0,
+        104.99999999976818
+      ]
+    },
+    "medio_dip_flexion": {
+      "activa": true,
+      "base_grados": 0.0,
+      "rom_nominal_grados": 56.0,
+      "rom_exportado_grados": 44.800000000000004,
+      "limites_modelo_grados": [
+        0.0,
+        80.00000000025992
+      ]
+    },
+    "anular_mcp_flexion": {
+      "activa": true,
+      "base_grados": 0.0,
+      "rom_nominal_grados": 68.0,
+      "rom_exportado_grados": 54.400000000000006,
+      "limites_modelo_grados": [
+        -14.99999999999144,
+        89.99999999971945
+      ]
+    },
+    "anular_mcp_abduccion": {
+      "activa": false,
+      "base_grados": 0.0,
+      "rom_nominal_grados": 0.0,
+      "rom_exportado_grados": 0.0,
+      "limites_modelo_grados": [
+        -20.000000000007685,
+        20.000000000007685
+      ]
+    },
+    "anular_pip_flexion": {
+      "activa": true,
+      "base_grados": 0.0,
+      "rom_nominal_grados": 90.0,
+      "rom_exportado_grados": 72.0,
+      "limites_modelo_grados": [
+        0.0,
+        104.99999999976818
+      ]
+    },
+    "anular_dip_flexion": {
+      "activa": true,
+      "base_grados": 0.0,
+      "rom_nominal_grados": 56.0,
+      "rom_exportado_grados": 44.800000000000004,
+      "limites_modelo_grados": [
+        0.0,
+        80.00000000025992
+      ]
+    },
+    "menique_mcp_flexion": {
+      "activa": true,
+      "base_grados": 0.0,
+      "rom_nominal_grados": 65.0,
+      "rom_exportado_grados": 52.0,
+      "limites_modelo_grados": [
+        -14.99999999999144,
+        89.99999999971945
+      ]
+    },
+    "menique_mcp_abduccion": {
+      "activa": false,
+      "base_grados": 0.0,
+      "rom_nominal_grados": 0.0,
+      "rom_exportado_grados": 0.0,
+      "limites_modelo_grados": [
+        -20.000000000007685,
+        20.000000000007685
+      ]
+    },
+    "menique_pip_flexion": {
+      "activa": true,
+      "base_grados": 0.0,
+      "rom_nominal_grados": 86.0,
+      "rom_exportado_grados": 68.8,
+      "limites_modelo_grados": [
+        0.0,
+        104.99999999976818
+      ]
+    },
+    "menique_dip_flexion": {
+      "activa": true,
+      "base_grados": 0.0,
+      "rom_nominal_grados": 51.0,
+      "rom_exportado_grados": 40.800000000000004,
+      "limites_modelo_grados": [
+        0.0,
+        80.00000000025992
+      ]
+    }
+  },
+  "nivel_preliminar": "80",
+  "mot_sha256": "94228469de3e2688e7e0756422756ae2c6adf460c11510025d0bedf7e2f969b0"
+}

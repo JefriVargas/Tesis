@@ -1,0 +1,16 @@
+{
+  "umbral_calidad": 0.8,
+  "recompensa_fallo": -1.0,
+  "longitud_bloque": 3,
+  "umbral_viabilidad": 0.8,
+  "bloques_iniciales": 256,
+  "bloques_maximos": 1024,
+  "semilla_contrafactual": 850000000,
+  "semilla_pacientes": 26012000,
+  "semilla_politicas": 26012600,
+  "semilla_remuestreo": 26012700,
+  "subida_reglas": 3,
+  "bootstrap": 10000,
+  "repeticiones": 96,
+  "realizaciones": 2
+}

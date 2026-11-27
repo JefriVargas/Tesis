@@ -1,0 +1,37 @@
+{
+  "configuracion_politicas": {
+    "schema_version": 1,
+    "escalas_observacion": {
+      "tiempo_sesion_s": 960,
+      "repeticiones_completadas": 96,
+      "descanso_desde_ultima_s": 20,
+      "ultimo_nivel_objetivo_pct_nominal": 100,
+      "ultimo_rmse_activo_grados": 30,
+      "ultima_velocidad_angular_media_activa_grados_s": 30,
+      "ultima_velocidad_punta_menique_m_s": 0.2
+    },
+    "epsilon_greedy_contextual": {
+      "epsilon": 0.1,
+      "regularizacion": 1.0
+    },
+    "linucb": {
+      "alpha": 1.0,
+      "regularizacion": 1.0
+    },
+    "thompson_contextual": {
+      "varianza": 1.0,
+      "regularizacion": 1.0
+    },
+    "q_learning": {
+      "tasa": 0.1,
+      "descuento": 0.9,
+      "epsilon": 0.1
+    },
+    "reglas": {
+      "ventana": 3,
+      "subir": 0.85,
+      "bajar": 0.65,
+      "nivel_inicial": "40"
+    }
+  }
+}
